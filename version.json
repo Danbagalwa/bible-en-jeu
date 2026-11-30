@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "build": 2,
+  "build_minimum": 1,
+  "date": "2026-11-30",
+  "apk": "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.0/bible-en-jeu.apk",
+  "sha256": "1167ece57a935f66012fcc1011fcdd2a78dbe8075d0a55b6ab8239da138c3cd5",
+  "nouveautes": [
+    "Première version publique de Bible en Jeu",
+    "Nouveau : 5e choix « Aucune de ces réponses » dans les QCM",
+    "Les questions peuvent ouvrir un verset ou une page de la bibliothèque en ligne jw.org",
+    "Mises à jour proposées directement dans l'application"
+  ]
+}

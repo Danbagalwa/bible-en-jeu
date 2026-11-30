@@ -1,0 +1,70 @@
+/* Site de Bible en Jeu : même charte que l'app (bleu, indigo, vert ; Luckiest Guy et Fredoka). */
+@font-face { font-family: "Luckiest Guy"; src: url("polices/LuckiestGuy-Regular.ttf") format("truetype"); font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("polices/Fredoka-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Fredoka"; src: url("polices/Fredoka-SemiBold.ttf") format("truetype"); font-weight: 600; font-display: swap; }
+
+:root {
+  --bleu: #2A84F5; --rayons: #3D9BFF; --rose: #FF4FA3; --vert: #3DDC6A; --bleu-clair: #7FE3FF;
+  --indigo: #1E1B4B; --blanc: #FFFFFF; --fond-clair: #F4F1FA;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; font-family: "Fredoka", system-ui, sans-serif; color: var(--indigo); line-height: 1.5;
+  background: var(--bleu) radial-gradient(circle at 50% -10%, var(--rayons) 0, var(--bleu) 60%) no-repeat;
+  min-height: 100vh;
+}
+a { color: inherit; }
+.page { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+
+.titre {
+  font-family: "Luckiest Guy", "Fredoka", sans-serif; text-transform: uppercase; color: var(--blanc);
+  text-shadow: 0 4px 0 var(--indigo); letter-spacing: 0.5px; margin: 0; line-height: 1.1;
+}
+.entete { text-align: center; padding: 8px 0 24px; }
+.entete img { width: min(320px, 80%); height: auto; filter: drop-shadow(0 6px 0 rgba(30, 27, 75, 0.35)); }
+.entete .slogan { font-size: 28px; margin-top: 8px; }
+
+.carte {
+  background: var(--blanc); border: 4px solid var(--indigo); border-radius: 24px;
+  box-shadow: 0 4px 0 var(--indigo); padding: 20px; margin: 0 0 20px;
+}
+.carte h2 {
+  font-family: "Luckiest Guy", "Fredoka", sans-serif; text-transform: uppercase; font-weight: 400;
+  font-size: 24px; margin: 0 0 8px;
+}
+.carte p { margin: 0 0 10px; }
+.carte ol, .carte ul { margin: 0 0 10px; padding-left: 22px; }
+.carte li { margin-bottom: 6px; }
+.petit { font-size: 14px; }
+
+.boutons { display: grid; gap: 14px; margin: 8px 0 4px; }
+@media (min-width: 620px) { .boutons { grid-template-columns: 1fr 1fr; } }
+.bouton {
+  display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; padding: 12px 18px;
+  font-family: "Luckiest Guy", "Fredoka", sans-serif; text-transform: uppercase; font-size: 20px; text-decoration: none;
+  color: var(--indigo); background: var(--vert); border: 4px solid var(--indigo); border-radius: 20px;
+  box-shadow: 0 6px 0 var(--indigo); transition: transform 0.1s, box-shadow 0.1s;
+}
+.bouton:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--indigo); }
+.bouton:focus-visible { outline: 4px solid var(--bleu-clair); outline-offset: 3px; }
+.bouton.secondaire { background: var(--bleu-clair); }
+.bouton svg { width: 26px; height: 26px; flex: none; }
+.version { text-align: center; font-size: 14px; margin: 8px 0 0; min-height: 21px; }
+
+.atouts { display: grid; gap: 12px; grid-template-columns: 1fr; margin: 0; padding: 0; list-style: none; }
+@media (min-width: 620px) { .atouts { grid-template-columns: 1fr 1fr; } }
+.atouts li { background: var(--fond-clair); border-radius: 16px; padding: 12px 14px; margin: 0; }
+.atouts strong { display: block; font-weight: 600; }
+
+.nouveautes li { margin-bottom: 2px; }
+.pied { text-align: center; color: var(--blanc); font-size: 14px; }
+.pied a { color: var(--blanc); font-weight: 600; }
+
+.texte h1 { font-size: 34px; margin-bottom: 20px; }
+.texte h2 { font-size: 20px; }
+.texte table { border-collapse: collapse; width: 100%; font-size: 15px; }
+.texte th, .texte td { border: 2px solid var(--fond-clair); padding: 8px; text-align: left; vertical-align: top; }
+.retour { display: inline-block; color: var(--blanc); font-weight: 600; margin-bottom: 16px; }
+
+@media (prefers-reduced-motion: reduce) { .bouton { transition: none; } }

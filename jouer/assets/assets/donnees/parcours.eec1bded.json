@@ -1,0 +1,387 @@
+{
+  "version": 1,
+  "note": "BROUILLON rédigé par Claude, À FAIRE RELIRE. Un parcours embarqué ne s'affiche chez les joueurs que si son statut est « publie » ; sinon il faut le publier depuis le back-office. Récits écrits pour le jeu (pas le texte de la Bible). Référence : La Bible. Traduction du monde nouveau.",
+  "parcours": [
+    {
+      "id": "joseph",
+      "statut": "brouillon",
+      "personnage": "Joseph",
+      "titre": "La vie de Joseph",
+      "description": "De ses rêves de jeunesse aux retrouvailles avec sa famille : même vendu, accusé et oublié, Joseph est resté fidèle, et Jéhovah ne l'a jamais abandonné.",
+      "couleur": "vert",
+      "badge": "Fidèle comme Joseph",
+      "defi": {"questions": 10, "secondes": 10, "vies": 3, "reussite": 0.7},
+      "frise": {"annee": 1750, "evenement": "Joseph est vendu en Égypte"},
+      "etapes": [
+        {
+          "id": "jos-1",
+          "titre": "Les rêves",
+          "icone": "reve",
+          "reference": "Genèse 37:2-11",
+          "verset": [1, 37, 2, 11],
+          "recit": "Joseph a 17 ans. Il garde les troupeaux avec ses frères, les fils de Jacob. Leur père, Jacob, que Dieu a aussi appelé Israël, aime Joseph plus que tous ses autres fils, parce qu'il l'a eu dans sa vieillesse. Il lui fait faire un long vêtement magnifique. En voyant cela, les frères de Joseph se mettent à le détester, au point de ne plus pouvoir lui parler gentiment.\n\nUn jour, Joseph raconte un rêve à ses frères. Ils étaient tous en train d'attacher des gerbes de blé dans les champs. Sa gerbe à lui s'est levée et s'est tenue droite, et leurs gerbes se sont inclinées devant elle. Ses frères lui demandent, fâchés, s'il pense vraiment devenir leur roi. Ils le détestent encore plus.\n\nPuis Joseph fait un autre rêve : le soleil, la lune et onze étoiles s'inclinent devant lui. Cette fois, il le raconte aussi à son père. Jacob le reprend : est-ce que ses parents et ses frères vont vraiment venir s'incliner devant lui ? Les frères de Joseph deviennent jaloux. Mais Jacob, lui, n'oublie pas ces paroles.\n\nJoseph ne le sait pas encore, mais ces rêves annoncent ce qui va arriver. Jéhovah a un projet pour lui et pour toute sa famille.",
+          "questions": [
+            {"id": "jos-1-1", "enonce": "Quel âge avait Joseph quand il gardait les troupeaux avec ses frères ?", "choix": ["12 ans", "17 ans", "20 ans", "30 ans"], "bonne": 1,
+             "explication": "La Bible précise que Joseph avait 17 ans. Il gardait les moutons avec ses frères.", "reference": "Genèse 37:2", "verset": [1, 37, 2], "niveau": 1},
+            {"id": "jos-1-2", "enonce": "Pourquoi les frères de Joseph le détestaient-ils ?", "choix": ["Il était paresseux", "Leur père l'aimait plus qu'eux", "Il avait volé leurs troupeaux", "Il refusait de travailler"], "bonne": 1,
+             "explication": "Jacob aimait Joseph plus que ses autres fils et lui avait offert un vêtement magnifique. Ses frères sont devenus jaloux et l'ont détesté.", "reference": "Genèse 37:3, 4", "verset": [1, 37, 3, 4], "niveau": 1},
+            {"id": "jos-1-3", "enonce": "Dans le premier rêve de Joseph, qu'est-ce qui s'inclinait devant sa gerbe ?", "choix": ["Les gerbes de ses frères", "Des moutons", "Des arbres", "Des étoiles"], "bonne": 0,
+             "explication": "Les gerbes de ses frères entouraient la sienne et s'inclinaient devant elle. Ses frères ont compris que le rêve parlait d'eux.", "reference": "Genèse 37:7, 8", "verset": [1, 37, 7, 8], "niveau": 1},
+            {"id": "jos-1-4", "type": "vrai_faux", "enonce": "Dans son deuxième rêve, Joseph a vu le soleil, la lune et onze étoiles s'incliner devant lui.", "bonne": true,
+             "explication": "Joseph a raconté ce rêve à son père et à ses frères. Jacob s'est demandé ce qu'il voulait dire, mais il ne l'a pas oublié.", "reference": "Genèse 37:9-11", "verset": [1, 37, 9, 11], "niveau": 1}
+          ]
+        },
+        {
+          "id": "jos-2",
+          "titre": "Vendu par ses frères",
+          "icone": "chaine",
+          "reference": "Genèse 37:12-36",
+          "verset": [1, 37, 12, 36],
+          "recit": "Les frères de Joseph font paître les troupeaux loin de la maison. Jacob envoie Joseph voir si tout va bien pour eux. Joseph les cherche longtemps et finit par les trouver. En le voyant arriver de loin, ses frères se moquent de lui en l'appelant le rêveur. Ils complotent de le tuer, puis de raconter qu'une bête sauvage l'a dévoré.\n\nRuben, l'aîné, refuse qu'on le tue. Il propose plutôt de le jeter dans une citerne vide, car il veut revenir plus tard le délivrer et le ramener à leur père. Quand Joseph arrive, ses frères lui arrachent son beau vêtement et le jettent dans la citerne.\n\nPeu après, des marchands ismaélites passent avec leurs chameaux. Ils transportent des marchandises vers l'Égypte. Juda dit à ses frères qu'ils ne gagneront rien à tuer leur propre frère, et il propose de le vendre. Joseph est alors vendu pour 20 pièces d'argent, et les marchands l'emmènent en Égypte.\n\nLes frères trempent ensuite le vêtement de Joseph dans le sang d'un bouc et l'apportent à leur père. Jacob croit que son fils a été tué par une bête sauvage. Il pleure pendant de longs jours, et personne ne peut le consoler. Pendant ce temps, en Égypte, Joseph est vendu à Potiphar, un officier de Pharaon.",
+          "questions": [
+            {"id": "jos-2-1", "enonce": "Lequel des frères a refusé qu'on tue Joseph et a proposé de le jeter dans une citerne ?", "choix": ["Juda", "Ruben", "Siméon", "Benjamin"], "bonne": 1,
+             "explication": "Ruben voulait sauver Joseph et le ramener plus tard à son père. Il a donc proposé de le jeter dans une citerne plutôt que de le tuer.", "reference": "Genèse 37:21, 22", "verset": [1, 37, 21, 22], "niveau": 1},
+            {"id": "jos-2-2", "enonce": "Pour combien de pièces d'argent Joseph a-t-il été vendu ?", "choix": ["10", "20", "30", "50"], "bonne": 1,
+             "explication": "Les frères de Joseph l'ont vendu aux marchands ismaélites pour 20 pièces d'argent. Les marchands l'ont emmené en Égypte.", "reference": "Genèse 37:28", "verset": [1, 37, 28], "niveau": 1},
+            {"id": "jos-2-3", "enonce": "Qu'ont fait les frères avec le vêtement de Joseph pour tromper leur père ?", "choix": ["Ils l'ont brûlé", "Ils l'ont trempé dans le sang d'un bouc", "Ils l'ont vendu", "Ils l'ont caché dans la citerne"], "bonne": 1,
+             "explication": "En voyant le vêtement taché de sang, Jacob a cru qu'une bête sauvage avait tué Joseph. Il a été profondément attristé.", "reference": "Genèse 37:31-34", "verset": [1, 37, 31, 34], "niveau": 1},
+            {"id": "jos-2-4", "type": "vrai_faux", "enonce": "Les marchands qui ont acheté Joseph se rendaient en Égypte.", "bonne": true,
+             "explication": "Les marchands ismaélites transportaient des marchandises vers l'Égypte. C'est là qu'ils ont emmené Joseph.", "reference": "Genèse 37:25, 28", "verset": [1, 37, 25, 28], "niveau": 1}
+          ]
+        },
+        {
+          "id": "jos-3",
+          "titre": "Chez Potiphar",
+          "icone": "maison",
+          "reference": "Genèse 39:1-20",
+          "verset": [1, 39, 1, 20],
+          "recit": "En Égypte, Joseph devient le serviteur de Potiphar, le chef de la garde de Pharaon. Loin de sa famille, il aurait pu se décourager. Mais Jéhovah est avec lui, et tout ce que Joseph fait réussit. Potiphar le remarque. Il lui fait confiance et lui confie toute sa maison. Grâce à Joseph, Jéhovah bénit la maison de Potiphar.\n\nJoseph est devenu un beau jeune homme. La femme de Potiphar le remarque et, jour après jour, elle essaie de le pousser à commettre l'immoralité avec elle. Joseph refuse chaque fois. Il lui explique que son maître lui a tout confié, sauf elle, parce qu'elle est sa femme. Surtout, Joseph ne veut pas commettre un si grand mal et pécher contre Dieu.\n\nUn jour, alors qu'aucun autre serviteur n'est dans la maison, elle l'attrape par son vêtement. Joseph s'enfuit dehors et laisse le vêtement dans sa main. Furieuse, elle montre ce vêtement aux serviteurs, puis à son mari, et elle accuse faussement Joseph d'avoir voulu l'agresser. Potiphar se met en colère et fait jeter Joseph en prison.\n\nJoseph a perdu sa place à cause d'un mensonge. Pourtant, il a fait le bon choix : il est resté fidèle à Jéhovah, même quand personne ne le voyait.",
+          "questions": [
+            {"id": "jos-3-1", "enonce": "Qui était Potiphar ?", "choix": ["Un frère de Joseph", "Le chef de la garde de Pharaon", "Un prophète", "Un marchand ismaélite"], "bonne": 1,
+             "explication": "Potiphar était un officier de Pharaon, le chef de la garde. Il a acheté Joseph aux marchands ismaélites.", "reference": "Genèse 39:1", "verset": [1, 39, 1], "niveau": 1},
+            {"id": "jos-3-2", "enonce": "Pourquoi tout ce que Joseph faisait réussissait-il ?", "choix": ["Il était très riche", "Jéhovah était avec lui", "Pharaon l'aidait", "Ses frères l'aidaient"], "bonne": 1,
+             "explication": "La Bible dit que Jéhovah était avec Joseph et faisait réussir tout ce qu'il faisait. Même Potiphar l'a remarqué.", "reference": "Genèse 39:2, 3", "verset": [1, 39, 2, 3], "niveau": 1},
+            {"id": "jos-3-3", "enonce": "Quand la femme de Potiphar l'a attrapé par son vêtement, qu'a fait Joseph ?", "choix": ["Il a accepté", "Il s'est enfui", "Il a appelé Pharaon", "Il est retourné chez son père"], "bonne": 1,
+             "explication": "Joseph s'est enfui dehors en laissant son vêtement. Il a préféré tout perdre plutôt que de désobéir à Dieu.", "reference": "Genèse 39:12", "verset": [1, 39, 12], "niveau": 1},
+            {"id": "jos-3-4", "type": "vrai_faux", "enonce": "Joseph a refusé les avances de la femme de Potiphar parce qu'il ne voulait pas pécher contre Dieu.", "bonne": true,
+             "explication": "Joseph savait que ce serait un grand mal et un péché contre Dieu. Sa fidélité à Jéhovah comptait plus que tout.", "reference": "Genèse 39:9", "verset": [1, 39, 9], "niveau": 1}
+          ]
+        },
+        {
+          "id": "jos-4",
+          "titre": "En prison",
+          "icone": "prison",
+          "reference": "Genèse 39:21–40:23",
+          "verset": [1, 40, 1, 23],
+          "recit": "Même en prison, Jéhovah reste avec Joseph. Le chef de la prison l'apprécie et lui confie la responsabilité des autres prisonniers.\n\nUn jour, deux serviteurs de Pharaon sont jetés dans la même prison : le chef des échansons, qui servait à boire au roi, et le chef des panetiers, qui préparait son pain. Une nuit, chacun d'eux fait un rêve. Le matin, Joseph les voit tristes et leur demande ce qui ne va pas. Ils répondent que personne ne peut leur expliquer leurs rêves. Joseph leur rappelle que les explications viennent de Dieu.\n\nL'échanson raconte qu'il a vu une vigne avec trois branches : il a pressé le raisin dans la coupe de Pharaon et la lui a donnée. Joseph lui explique que dans trois jours, Pharaon lui rendra sa place. Il lui demande aussi de parler de lui à Pharaon, car il n'a rien fait pour mériter la prison.\n\nLe panetier raconte à son tour qu'il portait trois corbeilles de pain sur la tête, et que des oiseaux mangeaient dans celle du dessus. Joseph lui explique que dans trois jours, Pharaon le fera mourir.\n\nTrois jours plus tard, tout arrive exactement comme Joseph l'a dit. Mais l'échanson, de retour au palais, oublie Joseph. Joseph reste en prison, mais Jéhovah, lui, ne l'a pas oublié.",
+          "questions": [
+            {"id": "jos-4-1", "enonce": "Quel était le travail du chef des échansons ?", "choix": ["Il préparait le pain du roi", "Il servait à boire au roi", "Il gardait la prison", "Il commandait l'armée"], "bonne": 1,
+             "explication": "L'échanson servait les boissons de Pharaon. Dans son rêve, il pressait du raisin dans la coupe du roi.", "reference": "Genèse 40:1, 11", "verset": [1, 40, 1, 11], "niveau": 1},
+            {"id": "jos-4-2", "enonce": "D'après Joseph, de qui viennent les explications des rêves ?", "choix": ["Des magiciens", "De Pharaon", "De Dieu", "Des sages d'Égypte"], "bonne": 2,
+             "explication": "Joseph ne s'est pas vanté de ses capacités. Il a reconnu que c'est Dieu qui donne le sens des rêves.", "reference": "Genèse 40:8", "verset": [1, 40, 8], "niveau": 1},
+            {"id": "jos-4-3", "enonce": "Dans combien de jours les deux rêves devaient-ils se réaliser ?", "choix": ["Un jour", "Trois jours", "Sept jours", "Dix jours"], "bonne": 1,
+             "explication": "Les trois branches et les trois corbeilles représentaient trois jours. Le troisième jour, tout s'est passé comme Joseph l'avait annoncé.", "reference": "Genèse 40:12, 18, 20", "verset": [1, 40, 12, 20], "niveau": 2},
+            {"id": "jos-4-4", "type": "vrai_faux", "enonce": "Une fois libéré, l'échanson a tout de suite parlé de Joseph à Pharaon.", "bonne": false,
+             "explication": "L'échanson a oublié Joseph. Il ne s'est souvenu de lui que deux ans plus tard, quand Pharaon a fait des rêves.", "reference": "Genèse 40:23 ; 41:1", "verset": [1, 40, 23], "niveau": 1}
+          ]
+        },
+        {
+          "id": "jos-5",
+          "titre": "Devant Pharaon",
+          "icone": "couronne",
+          "reference": "Genèse 41:1-57",
+          "verset": [1, 41, 1, 57],
+          "recit": "Deux ans plus tard, Pharaon fait deux rêves qui le troublent. Dans le premier, sept vaches grasses sortent du Nil, puis sept vaches maigres arrivent et les mangent. Dans le second, sept beaux épis poussent sur une seule tige, puis sept épis maigres et desséchés les avalent. Aucun magicien et aucun sage d'Égypte ne peut expliquer ces rêves.\n\nL'échanson se souvient alors de Joseph et en parle au roi. Pharaon fait sortir Joseph de prison. Joseph lui dit que ce n'est pas lui qui expliquera les rêves : c'est Dieu qui donnera la réponse. Les deux rêves annoncent la même chose : sept années de grande abondance vont venir en Égypte, puis sept années de famine. Joseph conseille à Pharaon de choisir un homme sage pour mettre de côté une partie des récoltes pendant les bonnes années.\n\nPharaon reconnaît que l'esprit de Dieu est sur Joseph. Il le met à la tête de toute l'Égypte : seul le roi est plus grand que lui. Joseph a alors 30 ans. Pendant sept ans, il fait stocker tellement de céréales qu'on arrête de les compter. Il se marie et a deux fils, Manassé et Éphraïm.\n\nQuand la famine arrive, l'Égypte a de quoi manger. Des gens de toute la terre viennent y acheter des céréales.",
+          "questions": [
+            {"id": "jos-5-1", "enonce": "Dans le premier rêve de Pharaon, qu'arrivait-il aux sept vaches grasses ?", "choix": ["Elles s'enfuyaient", "Les sept vaches maigres les mangeaient", "Elles donnaient du lait", "Elles tombaient dans le Nil"], "bonne": 1,
+             "explication": "Les sept vaches maigres mangeaient les sept vaches grasses. Ce rêve annonçait que la famine ferait oublier l'abondance.", "reference": "Genèse 41:2-4", "verset": [1, 41, 2, 4], "niveau": 1},
+            {"id": "jos-5-2", "enonce": "Qu'annonçaient les rêves de Pharaon ?", "choix": ["Une guerre", "Sept années d'abondance puis sept années de famine", "Une grande inondation", "La naissance d'un roi"], "bonne": 1,
+             "explication": "Joseph a expliqué que Dieu annonçait sept années d'abondance suivies de sept années de famine. Il fallait donc faire des réserves.", "reference": "Genèse 41:29, 30", "verset": [1, 41, 29, 30], "niveau": 1},
+            {"id": "jos-5-3", "enonce": "Quel âge avait Joseph quand il s'est présenté devant Pharaon ?", "choix": ["17 ans", "25 ans", "30 ans", "40 ans"], "bonne": 2,
+             "explication": "Joseph avait 30 ans. Il était arrivé en Égypte à 17 ans : environ 13 années difficiles s'étaient écoulées.", "reference": "Genèse 41:46", "verset": [1, 41, 46], "niveau": 2},
+            {"id": "jos-5-4", "enonce": "Comment s'appelaient les deux fils de Joseph ?", "choix": ["Ruben et Siméon", "Manassé et Éphraïm", "Lévi et Juda", "Caïn et Abel"], "bonne": 1,
+             "explication": "Joseph a eu deux fils en Égypte avant la famine : Manassé, puis Éphraïm.", "reference": "Genèse 41:50-52", "verset": [1, 41, 50, 52], "niveau": 2}
+          ]
+        },
+        {
+          "id": "jos-6",
+          "titre": "Les retrouvailles",
+          "icone": "coeur",
+          "reference": "Genèse 42:1–45:28",
+          "verset": [1, 45, 1, 15],
+          "recit": "La famine touche aussi le pays de Canaan. Jacob envoie dix de ses fils acheter des céréales en Égypte, mais il garde près de lui Benjamin, le plus jeune. Devant Joseph, les frères s'inclinent jusqu'à terre. Ils ne le reconnaissent pas, mais lui les reconnaît et se souvient de ses rêves.\n\nJoseph veut savoir si ses frères ont changé. Il les accuse d'être des espions, garde Siméon en Égypte et exige qu'ils reviennent avec Benjamin. Quand ils reviennent avec lui, Joseph fait cacher sa coupe d'argent dans le sac de Benjamin, puis il annonce que Benjamin restera son esclave. Juda supplie alors Joseph : il propose de devenir esclave à la place de son jeune frère, pour que leur père ne meure pas de chagrin.\n\nJoseph ne peut plus se retenir. Il fait sortir tous les Égyptiens, éclate en sanglots et dit à ses frères qui il est. Ses frères sont terrifiés. Mais Joseph les rassure : c'est Dieu qui l'a envoyé en Égypte avant eux, pour sauver des vies. Il leur pardonne et les embrasse en pleurant.\n\nEnfin, Jacob apprend que son fils est vivant. Toute la famille vient s'installer en Égypte, dans la région de Goshen, où Joseph prend soin d'elle. Jéhovah a tout fait tourner au bien.",
+          "questions": [
+            {"id": "jos-6-1", "enonce": "Quel frère Jacob a-t-il gardé près de lui lors du premier voyage en Égypte ?", "choix": ["Ruben", "Juda", "Benjamin", "Siméon"], "bonne": 2,
+             "explication": "Jacob n'a pas laissé partir Benjamin, le plus jeune. Il avait peur qu'il lui arrive malheur, comme à Joseph.", "reference": "Genèse 42:4", "verset": [1, 42, 4], "niveau": 1},
+            {"id": "jos-6-2", "type": "vrai_faux", "enonce": "Lors de leur premier voyage en Égypte, les frères ont tout de suite reconnu Joseph.", "bonne": false,
+             "explication": "Joseph a reconnu ses frères, mais eux ne l'ont pas reconnu. Il avait bien changé depuis qu'ils l'avaient vendu.", "reference": "Genèse 42:8", "verset": [1, 42, 8], "niveau": 1},
+            {"id": "jos-6-3", "enonce": "Qui a proposé de devenir esclave à la place de Benjamin ?", "choix": ["Ruben", "Juda", "Lévi", "Siméon"], "bonne": 1,
+             "explication": "Juda a supplié Joseph de le garder comme esclave à la place de Benjamin. Ses frères avaient vraiment changé.", "reference": "Genèse 44:33, 34", "verset": [1, 44, 33, 34], "niveau": 2},
+            {"id": "jos-6-4", "enonce": "D'après Joseph, pourquoi était-il arrivé en Égypte avant ses frères ?", "choix": ["Pour devenir riche", "Dieu l'avait envoyé pour sauver des vies", "Il voulait se venger", "C'était un hasard"], "bonne": 1,
+             "explication": "Joseph a vu la main de Dieu dans sa vie. Grâce à lui, sa famille et beaucoup d'autres ont survécu à la famine.", "reference": "Genèse 45:5, 7", "verset": [1, 45, 5, 7], "niveau": 1}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moise",
+      "statut": "brouillon",
+      "personnage": "Moïse",
+      "titre": "La vie de Moïse",
+      "description": "Sauvé des eaux, appelé au buisson ardent, il a conduit le peuple de Jéhovah hors d'Égypte et à travers le désert, jusqu'aux portes du pays promis.",
+      "couleur": "bleu-clair",
+      "badge": "Confiant comme Moïse",
+      "defi": {"questions": 10, "secondes": 10, "vies": 3, "reussite": 0.7},
+      "frise": {"annee": 1513, "evenement": "Moïse conduit le peuple hors d'Égypte"},
+      "etapes": [
+        {
+          "id": "moi-1",
+          "titre": "Sauvé des eaux",
+          "icone": "panier",
+          "reference": "Exode 1:8–2:10",
+          "verset": [2, 2, 1, 10],
+          "recit": "Longtemps après la mort de Joseph, un nouveau Pharaon règne sur l'Égypte. Il voit que les Israélites deviennent très nombreux et il a peur d'eux. Il en fait des esclaves et les oblige à travailler durement. Puis il donne un ordre terrible : tous les petits garçons des Hébreux qui naissent doivent être jetés dans le Nil.\n\nUne femme de la tribu de Lévi met au monde un beau petit garçon. Elle le cache pendant trois mois. Quand elle ne peut plus le cacher, elle prend un panier de papyrus, le rend étanche avec du goudron, y couche son bébé et le dépose au milieu des roseaux, au bord du Nil. La sœur du bébé reste à distance pour voir ce qui va se passer.\n\nLa fille de Pharaon descend au fleuve pour se laver. Elle aperçoit le panier, l'ouvre et voit le bébé qui pleure. Elle a pitié de lui et comprend que c'est un enfant des Hébreux. La sœur s'approche alors et propose d'aller chercher une femme hébreue pour le nourrir. Elle revient avec… la propre mère de l'enfant !\n\nQuand l'enfant a grandi, sa mère l'amène à la fille de Pharaon, qui l'adopte. Elle l'appelle Moïse, parce qu'elle l'a tiré de l'eau. Jéhovah veillait déjà sur celui qui allait libérer son peuple.",
+          "questions": [
+            {"id": "moi-1-1", "enonce": "Pendant combien de temps la mère de Moïse l'a-t-elle caché ?", "choix": ["Trois jours", "Trois mois", "Un an", "Trois ans"], "bonne": 1,
+             "explication": "La mère de Moïse l'a caché pendant trois mois pour le protéger de l'ordre de Pharaon. Ensuite, elle l'a déposé dans un panier au bord du Nil.", "reference": "Exode 2:2, 3", "verset": [2, 2, 2, 3], "niveau": 1},
+            {"id": "moi-1-2", "enonce": "Qui a trouvé le bébé dans son panier au bord du Nil ?", "choix": ["Une servante de Joseph", "La fille de Pharaon", "La sœur de Pharaon", "Un pêcheur égyptien"], "bonne": 1,
+             "explication": "La fille de Pharaon est descendue au fleuve et a vu le panier dans les roseaux. Elle a eu pitié du bébé qui pleurait.", "reference": "Exode 2:5, 6", "verset": [2, 2, 5, 6], "niveau": 1},
+            {"id": "moi-1-3", "enonce": "Qui a nourri le petit Moïse pour la fille de Pharaon ?", "choix": ["Une Égyptienne", "Sa propre mère", "La sage-femme", "La reine d'Égypte"], "bonne": 1,
+             "explication": "La sœur de Moïse a proposé une nourrice hébreue et elle est revenue avec leur mère. Ainsi, Moïse a été élevé d'abord par sa propre famille.", "reference": "Exode 2:7-9", "verset": [2, 2, 7, 9], "niveau": 2},
+            {"id": "moi-1-4", "type": "vrai_faux", "enonce": "La fille de Pharaon a appelé l'enfant Moïse parce qu'elle l'avait tiré de l'eau.", "bonne": true,
+             "explication": "Le nom de Moïse rappelle qu'il a été tiré de l'eau. La fille de Pharaon l'a adopté comme son fils.", "reference": "Exode 2:10", "verset": [2, 2, 10], "niveau": 1}
+          ]
+        },
+        {
+          "id": "moi-2",
+          "titre": "Le buisson ardent",
+          "icone": "feu",
+          "reference": "Exode 2:11–4:17",
+          "verset": [2, 3, 1, 10],
+          "recit": "Moïse grandit dans la maison de Pharaon, mais il n'oublie pas qu'il est Israélite. Un jour, il voit un Égyptien frapper un Hébreu. Moïse tue l'Égyptien. Quand Pharaon l'apprend, il cherche à le faire mourir. Moïse s'enfuit alors au pays de Madian. Il s'y marie et devient berger des troupeaux de son beau-père, Jéthro.\n\nDe longues années passent. Un jour, Moïse conduit le troupeau jusqu'à l'Horeb, la montagne du vrai Dieu. Là, l'ange de Jéhovah lui apparaît dans une flamme, au milieu d'un buisson. Le buisson brûle, mais il ne se consume pas ! Moïse s'approche pour voir. Dieu l'appelle et lui demande d'enlever ses sandales, car l'endroit où il se tient est saint.\n\nJéhovah lui dit qu'il a vu la souffrance de son peuple en Égypte et qu'il va le délivrer. Il envoie Moïse auprès de Pharaon pour faire sortir les Israélites. Moïse a peur : qui est-il pour faire une chose pareille ? Jéhovah lui promet d'être avec lui et lui donne des signes : son bâton se change en serpent devant lui.\n\nMoïse dit encore qu'il ne sait pas bien parler. Alors Jéhovah lui donne son frère Aaron pour parler à sa place. Moïse prend son bâton et repart vers l'Égypte.",
+          "questions": [
+            {"id": "moi-2-1", "enonce": "Pourquoi Moïse s'est-il enfui d'Égypte ?", "choix": ["Il avait volé Pharaon", "Il avait tué un Égyptien", "Il voulait devenir berger", "Sa famille était partie"], "bonne": 1,
+             "explication": "Moïse avait tué un Égyptien qui frappait un Hébreu. Pharaon a voulu le faire mourir, et Moïse s'est enfui au pays de Madian.", "reference": "Exode 2:11-15", "verset": [2, 2, 11, 15], "niveau": 1},
+            {"id": "moi-2-2", "enonce": "Qu'avait de particulier le buisson que Moïse a vu ?", "choix": ["Il portait des fruits d'or", "Il brûlait sans se consumer", "Il parlait tout seul", "Il était plus haut que la montagne"], "bonne": 1,
+             "explication": "Le buisson était en feu, mais il ne se consumait pas. C'est là que l'ange de Jéhovah est apparu à Moïse.", "reference": "Exode 3:2, 3", "verset": [2, 3, 2, 3], "niveau": 1},
+            {"id": "moi-2-3", "enonce": "Qu'est-ce que Dieu a demandé à Moïse d'enlever près du buisson ?", "choix": ["Son manteau", "Ses sandales", "Sa ceinture", "Son bâton"], "bonne": 1,
+             "explication": "Dieu a demandé à Moïse d'enlever ses sandales, car l'endroit était saint. C'était une marque de respect envers Jéhovah.", "reference": "Exode 3:5", "verset": [2, 3, 5], "niveau": 1},
+            {"id": "moi-2-4", "enonce": "Qui Jéhovah a-t-il donné à Moïse pour parler à sa place ?", "choix": ["Josué", "Aaron, son frère", "Jéthro, son beau-père", "Caleb"], "bonne": 1,
+             "explication": "Moïse pensait qu'il parlait mal. Jéhovah lui a donné son frère Aaron pour parler au peuple et à Pharaon.", "reference": "Exode 4:14-16", "verset": [2, 4, 14, 16], "niveau": 1}
+          ]
+        },
+        {
+          "id": "moi-3",
+          "titre": "Les plaies d'Égypte",
+          "icone": "eclair",
+          "reference": "Exode 5:1–12:42",
+          "verset": [2, 12, 21, 31],
+          "recit": "Moïse et Aaron se présentent devant Pharaon. Ils lui transmettent le message de Jéhovah : laisse partir mon peuple. Pharaon répond avec mépris qu'il ne connaît pas Jéhovah et qu'il ne laissera pas partir Israël. Il oblige même les Israélites à travailler encore plus dur.\n\nAlors Jéhovah frappe l'Égypte de plaies, l'une après l'autre. L'eau du Nil se change en sang. Puis viennent des grenouilles, des moustiques, des taons, une maladie qui tue le bétail, des furoncles, la grêle, les sauterelles et trois jours d'obscurité. À partir de la quatrième plaie, Jéhovah protège la région de Goshen, où vivent les Israélites. Chaque fois, Pharaon promet de laisser partir le peuple, puis il change d'avis.\n\nAvant la dixième plaie, Jéhovah donne des instructions à son peuple. Chaque famille doit tuer un agneau et mettre de son sang sur les montants et le haut de la porte de sa maison. Cette nuit-là, l'ange de Jéhovah frappe tous les premiers-nés d'Égypte, mais il passe au-dessus des maisons marquées par le sang. C'est la Pâque.\n\nCette fois, Pharaon cède. Il appelle Moïse et Aaron pendant la nuit et leur dit de partir. Les Israélites quittent l'Égypte, libres, après de longues années d'esclavage.",
+          "questions": [
+            {"id": "moi-3-1", "enonce": "Qu'est-il arrivé à l'eau du Nil lors de la première plaie ?", "choix": ["Elle a gelé", "Elle s'est changée en sang", "Elle a disparu", "Elle est devenue salée"], "bonne": 1,
+             "explication": "Lors de la première plaie, l'eau du Nil s'est changée en sang. Les poissons sont morts et les Égyptiens ne pouvaient plus boire l'eau du fleuve.", "reference": "Exode 7:20, 21", "verset": [2, 7, 20, 21], "niveau": 1},
+            {"id": "moi-3-2", "type": "vrai_faux", "enonce": "Pharaon a accepté de laisser partir les Israélites dès la première demande de Moïse.", "bonne": false,
+             "explication": "Pharaon a d'abord refusé en disant qu'il ne connaissait pas Jéhovah. Il n'a laissé partir le peuple qu'après la dixième plaie.", "reference": "Exode 5:1, 2", "verset": [2, 5, 1, 2], "niveau": 1},
+            {"id": "moi-3-3", "enonce": "Que devaient mettre les Israélites sur les montants de leur porte, la nuit de la Pâque ?", "choix": ["De l'huile", "Le sang de l'agneau", "Des branches d'olivier", "De la farine"], "bonne": 1,
+             "explication": "Le sang de l'agneau sur la porte était un signe. L'ange de Jéhovah passait au-dessus des maisons marquées ainsi.", "reference": "Exode 12:7, 13", "verset": [2, 12, 7, 13], "niveau": 1},
+            {"id": "moi-3-4", "enonce": "Combien de plaies Jéhovah a-t-il envoyées sur l'Égypte ?", "choix": ["Trois", "Sept", "Dix", "Douze"], "bonne": 2,
+             "explication": "Il y a eu dix plaies. La dernière, la mort des premiers-nés, a décidé Pharaon à laisser partir Israël.", "reference": "Exode 11:1 ; 12:29-31", "verset": [2, 12, 29, 31], "niveau": 2}
+          ]
+        },
+        {
+          "id": "moi-4",
+          "titre": "La mer Rouge",
+          "icone": "eau",
+          "reference": "Exode 13:17–15:21",
+          "verset": [2, 14, 13, 31],
+          "recit": "Jéhovah guide son peuple dans le désert. Le jour, il marche devant eux dans une colonne de nuée ; la nuit, dans une colonne de feu qui les éclaire. Les Israélites campent au bord de la mer Rouge.\n\nPendant ce temps, Pharaon regrette d'avoir laissé partir ses esclaves. Il prend ses chars et son armée et se lance à leur poursuite. En voyant les Égyptiens arriver, les Israélites sont terrifiés : devant eux la mer, derrière eux l'armée ! Moïse leur dit de ne pas avoir peur et de regarder comment Jéhovah va les sauver.\n\nLa colonne de nuée se place alors entre les Israélites et les Égyptiens. Moïse tend la main au-dessus de la mer. Toute la nuit, Jéhovah fait souffler un fort vent d'est qui ouvre un passage. Les eaux se dressent comme un mur à droite et à gauche, et les Israélites traversent la mer à pied sec.\n\nLes Égyptiens les suivent dans le passage. Mais quand tout le peuple est arrivé de l'autre côté, Moïse tend de nouveau la main. Les eaux reviennent et recouvrent les chars et toute l'armée de Pharaon. Sauvé, le peuple chante sa joie et remercie Jéhovah. Miriam, la sœur de Moïse, prend un tambourin, et les femmes dansent avec elle.",
+          "questions": [
+            {"id": "moi-4-1", "enonce": "Comment Jéhovah guidait-il son peuple dans le désert ?", "choix": ["Par une étoile", "Par une colonne de nuée le jour et de feu la nuit", "Par un ange visible", "Par une carte donnée à Moïse"], "bonne": 1,
+             "explication": "Le jour, une colonne de nuée marchait devant le peuple ; la nuit, une colonne de feu l'éclairait. Le peuple pouvait avancer de jour comme de nuit.", "reference": "Exode 13:21, 22", "verset": [2, 13, 21, 22], "niveau": 1},
+            {"id": "moi-4-2", "enonce": "Comment le passage s'est-il ouvert dans la mer ?", "choix": ["Moïse a creusé un tunnel", "Jéhovah a fait souffler un fort vent d'est", "La mer était asséchée depuis longtemps", "Les Israélites ont construit un pont"], "bonne": 1,
+             "explication": "Moïse a tendu la main au-dessus de la mer, et Jéhovah a fait souffler un fort vent d'est toute la nuit. Les eaux se sont séparées.", "reference": "Exode 14:21", "verset": [2, 14, 21], "niveau": 1},
+            {"id": "moi-4-3", "type": "vrai_faux", "enonce": "Les Israélites ont traversé la mer Rouge à pied sec.", "bonne": true,
+             "explication": "Les eaux formaient comme un mur de chaque côté. Les Israélites ont marché au milieu de la mer, sur le sol sec.", "reference": "Exode 14:22", "verset": [2, 14, 22], "niveau": 1},
+            {"id": "moi-4-4", "enonce": "Qui a pris un tambourin et dansé avec les femmes après la traversée ?", "choix": ["Miriam", "Ruth", "Esther", "Déborah"], "bonne": 0,
+             "explication": "Miriam, la sœur de Moïse et d'Aaron, a pris un tambourin. Les femmes ont dansé et chanté avec elle pour louer Jéhovah.", "reference": "Exode 15:20, 21", "verset": [2, 15, 20, 21], "niveau": 2}
+          ]
+        },
+        {
+          "id": "moi-5",
+          "titre": "Le Sinaï",
+          "icone": "tablettes",
+          "reference": "Exode 19:1–20:21 ; 24:12–32:20",
+          "verset": [2, 20, 1, 17],
+          "recit": "Trois mois après la sortie d'Égypte, les Israélites arrivent devant le mont Sinaï. Jéhovah leur dit que, s'ils lui obéissent, ils deviendront son peuple particulier. Le peuple répond qu'il fera tout ce que Jéhovah a dit.\n\nQuelques jours plus tard, la montagne fume, le tonnerre gronde, les éclairs brillent et un son de trompette retentit très fort. Tout le peuple tremble. Jéhovah donne alors les Dix Commandements : adorer Jéhovah seul, ne pas se faire d'idoles, respecter ses parents, ne pas tuer, ne pas voler, ne pas mentir, et d'autres lois encore.\n\nMoïse monte ensuite sur la montagne et il y reste quarante jours et quarante nuits. Jéhovah lui donne deux tablettes de pierre, écrites par le doigt de Dieu. Mais en bas, le peuple trouve que Moïse tarde. Les Israélites demandent à Aaron de leur faire un dieu. Aaron rassemble leurs bijoux en or et fabrique une statue de veau. Le peuple se met à faire la fête autour de l'idole.\n\nQuand Moïse descend et voit cela, il se met en colère. Il jette les tablettes, qui se brisent au pied de la montagne, puis il détruit le veau d'or. Plus tard, Jéhovah lui demandera de tailler deux nouvelles tablettes.",
+          "questions": [
+            {"id": "moi-5-1", "enonce": "Combien de temps Moïse est-il resté sur la montagne avec Jéhovah ?", "choix": ["Sept jours", "Quarante jours et quarante nuits", "Trois mois", "Un an"], "bonne": 1,
+             "explication": "Moïse est resté quarante jours et quarante nuits sur la montagne. Pendant ce temps, Jéhovah lui a donné ses instructions pour le peuple.", "reference": "Exode 24:18", "verset": [2, 24, 18], "niveau": 1},
+            {"id": "moi-5-2", "enonce": "Qui avait écrit sur les deux tablettes de pierre ?", "choix": ["Moïse", "Aaron", "Le doigt de Dieu", "Un scribe égyptien"], "bonne": 2,
+             "explication": "La Bible dit que les tablettes étaient écrites par le doigt de Dieu. C'est Jéhovah lui-même qui avait donné ces lois.", "reference": "Exode 31:18", "verset": [2, 31, 18], "niveau": 1},
+            {"id": "moi-5-3", "enonce": "Qu'a fabriqué le peuple pendant que Moïse était sur la montagne ?", "choix": ["Un autel de pierres", "Un veau en or", "Une grande tente", "Un bateau"], "bonne": 1,
+             "explication": "Le peuple a demandé à Aaron de lui faire un dieu, et Aaron a fabriqué un veau en or. C'était de l'idolâtrie, que Jéhovah venait d'interdire.", "reference": "Exode 32:1-4", "verset": [2, 32, 1, 4], "niveau": 1},
+            {"id": "moi-5-4", "type": "vrai_faux", "enonce": "En voyant le veau d'or, Moïse a jeté les tablettes, qui se sont brisées.", "bonne": true,
+             "explication": "En colère, Moïse a brisé les tablettes au pied de la montagne. Puis il a détruit le veau d'or.", "reference": "Exode 32:19, 20", "verset": [2, 32, 19, 20], "niveau": 1}
+          ]
+        },
+        {
+          "id": "moi-6",
+          "titre": "Le désert",
+          "icone": "desert",
+          "reference": "Exode 16 ; Nombres 13:1–14:35 ; 20:1-13",
+          "verset": [4, 14, 6, 9],
+          "recit": "Dans le désert, il n'y a ni champs ni marchés. Pourtant, Jéhovah nourrit son peuple. Chaque matin, le sol est couvert d'une nourriture fine et blanche que les Israélites appellent la manne. Le sixième jour, ils en ramassent deux fois plus, car le sabbat, il n'y en a pas.\n\nArrivé près du pays promis, Moïse envoie douze hommes explorer le pays de Canaan. Ils reviennent au bout de quarante jours avec d'énormes grappes de raisin. Mais dix d'entre eux font peur au peuple : les habitants sont forts, les villes ont des murailles, il ne faut pas y aller ! Seuls Josué et Caleb disent que Jéhovah est avec eux et qu'il leur donnera le pays. Le peuple ne les écoute pas et veut même retourner en Égypte. Jéhovah annonce alors que les Israélites resteront quarante ans dans le désert.\n\nPlus tard, à Meriba, le peuple manque d'eau et se plaint encore. Jéhovah demande à Moïse de parler au rocher devant tout le monde. Mais Moïse, irrité, frappe le rocher deux fois avec son bâton. L'eau jaillit, mais Moïse n'a pas honoré Jéhovah devant le peuple. Jéhovah lui dit qu'il ne fera pas entrer Israël dans le pays promis.",
+          "questions": [
+            {"id": "moi-6-1", "enonce": "Comment s'appelait la nourriture que Jéhovah donnait chaque matin dans le désert ?", "choix": ["La manne", "Le pain azyme", "Le miel sauvage", "Les cailles"], "bonne": 0,
+             "explication": "Les Israélites ont appelé cette nourriture la manne. Jéhovah les en a nourris pendant toutes leurs années dans le désert.", "reference": "Exode 16:31, 35", "verset": [2, 16, 31, 35], "niveau": 1},
+            {"id": "moi-6-2", "enonce": "Quels espions ont encouragé le peuple à faire confiance à Jéhovah ?", "choix": ["Aaron et Hour", "Josué et Caleb", "Moïse et Aaron", "Ruben et Juda"], "bonne": 1,
+             "explication": "Josué et Caleb étaient sûrs que Jéhovah donnerait le pays à son peuple. Les dix autres espions ont fait peur au peuple.", "reference": "Nombres 14:6-9", "verset": [4, 14, 6, 9], "niveau": 1},
+            {"id": "moi-6-3", "enonce": "Combien d'années le peuple est-il resté dans le désert ?", "choix": ["Dix ans", "Vingt ans", "Quarante ans", "Cent ans"], "bonne": 2,
+             "explication": "Parce que le peuple n'avait pas fait confiance à Jéhovah, il est resté quarante ans dans le désert.", "reference": "Nombres 14:33, 34", "verset": [4, 14, 33, 34], "niveau": 1},
+            {"id": "moi-6-4", "enonce": "À Meriba, qu'a fait Moïse au lieu de parler au rocher ?", "choix": ["Il a prié en silence", "Il a frappé le rocher deux fois", "Il a creusé un puits", "Il a renvoyé le peuple"], "bonne": 1,
+             "explication": "Moïse a frappé le rocher deux fois au lieu de lui parler, et il n'a pas honoré Jéhovah devant le peuple. C'est pourquoi il n'est pas entré dans le pays promis.", "reference": "Nombres 20:8-12", "verset": [4, 20, 8, 12], "niveau": 2}
+          ]
+        },
+        {
+          "id": "moi-7",
+          "titre": "Le mont Nébo",
+          "icone": "montagne",
+          "reference": "Deutéronome 31:1-8 ; 34:1-12",
+          "verset": [5, 34, 1, 12],
+          "recit": "Les quarante années dans le désert touchent à leur fin. Le peuple campe dans les plaines de Moab, juste avant d'entrer dans le pays promis. Moïse a 120 ans. Il rassemble les Israélites et leur rappelle tout ce que Jéhovah a fait pour eux. Il les supplie de rester fidèles et d'aimer Jéhovah de tout leur cœur.\n\nMoïse sait qu'il ne traversera pas le Jourdain. Devant tout le peuple, il encourage Josué, qui va le remplacer : il doit être fort et courageux, car Jéhovah marchera devant lui et ne l'abandonnera jamais.\n\nPuis Moïse monte seul sur le mont Nébo, en face de Jéricho. Depuis le sommet, Jéhovah lui montre tout le pays promis, du nord au sud, jusqu'à la mer. C'est le pays que Jéhovah avait promis à Abraham, à Isaac et à Jacob. Moïse le voit de ses propres yeux, mais il n'y entre pas.\n\nMoïse meurt là, dans le pays de Moab. Il avait encore une bonne vue et toutes ses forces. Jéhovah l'enterre, et personne ne connaît l'endroit de sa tombe. Le peuple le pleure pendant trente jours. Jamais un autre prophète en Israël n'a été comme Moïse, que Jéhovah connaissait face à face.",
+          "questions": [
+            {"id": "moi-7-1", "enonce": "Quel âge avait Moïse à sa mort ?", "choix": ["80 ans", "100 ans", "120 ans", "150 ans"], "bonne": 2,
+             "explication": "Moïse avait 120 ans. La Bible précise qu'il voyait encore bien et qu'il avait gardé ses forces.", "reference": "Deutéronome 34:7", "verset": [5, 34, 7], "niveau": 2},
+            {"id": "moi-7-2", "enonce": "Qui a succédé à Moïse pour conduire le peuple ?", "choix": ["Aaron", "Caleb", "Josué", "Samuel"], "bonne": 2,
+             "explication": "Moïse a encouragé Josué devant tout le peuple. C'est Josué qui a conduit Israël dans le pays promis.", "reference": "Deutéronome 31:7, 8", "verset": [5, 31, 7, 8], "niveau": 1},
+            {"id": "moi-7-3", "enonce": "Qu'est-ce que Jéhovah a montré à Moïse depuis le mont Nébo ?", "choix": ["L'Égypte", "Le pays promis", "La mer Rouge", "Le mont Sinaï"], "bonne": 1,
+             "explication": "Depuis le sommet, Jéhovah a montré à Moïse tout le pays promis à Abraham, Isaac et Jacob. Moïse l'a vu, mais il n'y est pas entré.", "reference": "Deutéronome 34:1-4", "verset": [5, 34, 1, 4], "niveau": 1},
+            {"id": "moi-7-4", "type": "vrai_faux", "enonce": "On connaît aujourd'hui l'endroit exact de la tombe de Moïse.", "bonne": false,
+             "explication": "Jéhovah a enterré Moïse dans le pays de Moab, et personne ne connaît l'endroit de sa tombe.", "reference": "Deutéronome 34:6", "verset": [5, 34, 6], "niveau": 1}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "david",
+      "statut": "brouillon",
+      "personnage": "David",
+      "titre": "La vie de David",
+      "description": "Du jeune berger au roi d'Israël : sa foi face à Goliath, son amitié avec Jonathan, ses fautes, son repentir et son amour pour Jéhovah.",
+      "couleur": "rose",
+      "badge": "Courageux comme David",
+      "defi": {"questions": 10, "secondes": 10, "vies": 3, "reussite": 0.7},
+      "frise": {"annee": 1077, "evenement": "David devient roi"},
+      "etapes": [
+        {
+          "id": "dav-1",
+          "titre": "Le berger",
+          "icone": "berger",
+          "reference": "1 Samuel 16:1-23",
+          "verset": [9, 16, 1, 13],
+          "recit": "Le roi Saül a désobéi à Jéhovah, et Jéhovah l'a rejeté. Il envoie le prophète Samuel à Bethléem, chez un homme qui a plusieurs fils : l'un d'eux sera le futur roi d'Israël.\n\nQuand Samuel voit Éliab, le fils aîné, grand et beau, il se dit que c'est sûrement lui. Mais Jéhovah lui explique qu'il ne faut pas regarder l'apparence ni la taille : l'homme voit ce qui se voit, mais Jéhovah voit le cœur. Sept fils passent ainsi devant Samuel, et Jéhovah n'en choisit aucun.\n\nSamuel demande s'il n'y a pas d'autres enfants. Il reste le plus jeune, David, qui garde les moutons. On l'appelle. C'est un garçon au teint coloré, aux beaux yeux. Jéhovah dit à Samuel que c'est lui. Samuel prend sa corne d'huile et oint David au milieu de ses frères. À partir de ce jour, l'esprit de Jéhovah agit avec force sur David.\n\nDavid est un berger courageux : pour protéger ses moutons, il a déjà affronté un lion et un ours. Il joue aussi très bien de la harpe. Quand le roi Saül est tourmenté, on fait venir David au palais. Il joue pour le roi, et Saül se sent mieux.",
+          "questions": [
+            {"id": "dav-1-1", "enonce": "Quel prophète Jéhovah a-t-il envoyé à Bethléem pour oindre le futur roi ?", "choix": ["Nathan", "Samuel", "Élie", "Élisée"], "bonne": 1,
+             "explication": "Jéhovah a envoyé Samuel à Bethléem. C'est lui qui a oint David comme futur roi d'Israël.", "reference": "1 Samuel 16:1", "verset": [9, 16, 1], "niveau": 1},
+            {"id": "dav-1-2", "enonce": "Selon Jéhovah, que regarde-t-il chez une personne ?", "choix": ["Sa taille", "Sa beauté", "Son cœur", "Sa richesse"], "bonne": 2,
+             "explication": "L'homme voit ce qui se voit, mais Jéhovah voit le cœur. Il a choisi David pour ses qualités intérieures.", "reference": "1 Samuel 16:7", "verset": [9, 16, 7], "niveau": 1},
+            {"id": "dav-1-3", "enonce": "Que faisait David quand Samuel est arrivé ?", "choix": ["Il dormait", "Il gardait les moutons", "Il était à l'armée", "Il étudiait la Loi"], "bonne": 1,
+             "explication": "David, le plus jeune, gardait les moutons. On est allé le chercher pour qu'il vienne devant Samuel.", "reference": "1 Samuel 16:11, 12", "verset": [9, 16, 11, 12], "niveau": 1},
+            {"id": "dav-1-4", "enonce": "De quel instrument David jouait-il pour le roi Saül ?", "choix": ["De la trompette", "De la flûte", "De la harpe", "Du tambourin"], "bonne": 2,
+             "explication": "David jouait de la harpe pour Saül. Quand il jouait, le roi se sentait soulagé.", "reference": "1 Samuel 16:23", "verset": [9, 16, 23], "niveau": 1}
+          ]
+        },
+        {
+          "id": "dav-2",
+          "titre": "Goliath",
+          "icone": "fronde",
+          "reference": "1 Samuel 17:1-54",
+          "verset": [9, 17, 41, 51],
+          "recit": "Les Philistins sont en guerre contre Israël. Les deux armées se font face, chacune sur une colline, avec une vallée entre elles. Chaque jour, un géant philistin, Goliath de Gath, sort de son camp. Il porte une armure de bronze et une énorme lance. Il défie Israël : qu'un soldat vienne se battre contre lui ! Pendant quarante jours, matin et soir, il recommence. Saül et ses soldats ont très peur.\n\nUn jour, David apporte de la nourriture à ses frères qui sont à l'armée. Il entend Goliath et s'indigne : comment ce Philistin ose-t-il provoquer l'armée du Dieu vivant ? David dit à Saül qu'il ira se battre. Jéhovah l'a sauvé du lion et de l'ours ; il le sauvera aussi de ce Philistin.\n\nSaül lui fait mettre son armure, mais David n'a pas l'habitude de la porter et l'enlève. Il prend son bâton, choisit cinq pierres lisses dans le torrent et s'avance avec sa fronde. Goliath se moque de lui. David lui répond qu'il vient avec une épée, mais que lui vient au nom de Jéhovah.\n\nDavid court vers Goliath, lance une pierre avec sa fronde et l'atteint au front. Le géant tombe face contre terre. David prend l'épée de Goliath et le tue. Les Philistins s'enfuient. Tout le monde a vu que Jéhovah sauve son peuple.",
+          "questions": [
+            {"id": "dav-2-1", "enonce": "Pendant combien de jours Goliath a-t-il défié l'armée d'Israël ?", "choix": ["7 jours", "12 jours", "40 jours", "100 jours"], "bonne": 2,
+             "explication": "Goliath est sorti matin et soir pendant quarante jours. Aucun soldat d'Israël n'osait l'affronter.", "reference": "1 Samuel 17:16", "verset": [9, 17, 16], "niveau": 2},
+            {"id": "dav-2-2", "enonce": "Combien de pierres David a-t-il choisies dans le torrent ?", "choix": ["Une", "Trois", "Cinq", "Sept"], "bonne": 2,
+             "explication": "David a choisi cinq pierres lisses et les a mises dans son sac de berger. Une seule a suffi pour vaincre Goliath.", "reference": "1 Samuel 17:40", "verset": [9, 17, 40], "niveau": 1},
+            {"id": "dav-2-3", "enonce": "Au nom de qui David a-t-il affronté Goliath ?", "choix": ["Au nom du roi Saül", "Au nom de Jéhovah", "Au nom de ses frères", "Au nom de Samuel"], "bonne": 1,
+             "explication": "David a dit à Goliath qu'il venait au nom de Jéhovah, le Dieu des armées d'Israël. Il comptait sur Dieu, pas sur des armes.", "reference": "1 Samuel 17:45", "verset": [9, 17, 45], "niveau": 1},
+            {"id": "dav-2-4", "type": "vrai_faux", "enonce": "David a gardé l'armure du roi Saül pour combattre Goliath.", "bonne": false,
+             "explication": "David a essayé l'armure de Saül, puis il l'a enlevée car il n'avait pas l'habitude de la porter. Il est parti avec son bâton et sa fronde.", "reference": "1 Samuel 17:38-40", "verset": [9, 17, 38, 40], "niveau": 1}
+          ]
+        },
+        {
+          "id": "dav-3",
+          "titre": "Saül et Jonathan",
+          "icone": "amitie",
+          "reference": "1 Samuel 18:1–24:22",
+          "verset": [9, 18, 1, 9],
+          "recit": "Après la victoire sur Goliath, Jonathan, le fils du roi Saül, s'attache profondément à David. Il l'aime comme lui-même. Pour sceller leur amitié, il lui donne son manteau, son épée, son arc et sa ceinture.\n\nMais quand l'armée revient, les femmes sortent des villes en chantant que Saül a tué des milliers d'ennemis, et David des dizaines de milliers. Saül devient furieux et jaloux. Dès ce jour, il regarde David avec méfiance. Un jour, pendant que David joue de la harpe, Saül lance même sa lance pour le clouer au mur ! David l'évite.\n\nDavid doit fuir. Jonathan, lui, reste un ami fidèle, même contre son propre père. Il prévient David du danger grâce à un signal convenu avec des flèches. Les deux amis se disent adieu en pleurant et se promettent de rester fidèles l'un à l'autre.\n\nSaül poursuit David avec des milliers de soldats. Un jour, Saül entre seul dans une grotte où David et ses hommes sont cachés. Les hommes de David lui disent que c'est l'occasion de se débarrasser de lui. Mais David refuse de faire du mal à l'oint de Jéhovah. Il coupe seulement le bord du manteau de Saül. Quand Saül l'apprend, il reconnaît que David est plus juste que lui.",
+          "questions": [
+            {"id": "dav-3-1", "enonce": "Pourquoi le roi Saül est-il devenu jaloux de David ?", "choix": ["David était plus riche que lui", "Les femmes chantaient que David avait tué plus d'ennemis que lui", "David voulait épouser sa fille", "David avait refusé de jouer de la harpe"], "bonne": 1,
+             "explication": "Les femmes chantaient que Saül avait tué des milliers d'ennemis, et David des dizaines de milliers. Saül s'est mis en colère et s'est méfié de David.", "reference": "1 Samuel 18:7-9", "verset": [9, 18, 7, 9], "niveau": 1},
+            {"id": "dav-3-2", "enonce": "Qu'a donné Jonathan à David en signe d'amitié ?", "choix": ["Un troupeau de moutons", "Son manteau, son épée et son arc", "Une couronne", "Une maison à Jérusalem"], "bonne": 1,
+             "explication": "Jonathan a donné à David son manteau, son épée, son arc et sa ceinture. Il l'aimait comme lui-même.", "reference": "1 Samuel 18:1-4", "verset": [9, 18, 1, 4], "niveau": 1},
+            {"id": "dav-3-3", "enonce": "Dans la grotte, qu'a fait David au roi Saül ?", "choix": ["Il l'a tué", "Il a coupé le bord de son manteau", "Il l'a fait prisonnier", "Il lui a pris sa couronne"], "bonne": 1,
+             "explication": "David a seulement coupé le bord du manteau de Saül. Il a ensuite montré ce morceau à Saül pour prouver qu'il ne lui voulait pas de mal.", "reference": "1 Samuel 24:4, 11", "verset": [9, 24, 4, 11], "niveau": 2},
+            {"id": "dav-3-4", "type": "vrai_faux", "enonce": "David a refusé de faire du mal à Saül parce que Saül était l'oint de Jéhovah.", "bonne": true,
+             "explication": "David respectait le choix de Jéhovah. Il a laissé Jéhovah juger Saül au lieu de se venger lui-même.", "reference": "1 Samuel 24:6, 12", "verset": [9, 24, 6, 12], "niveau": 1}
+          ]
+        },
+        {
+          "id": "dav-4",
+          "titre": "Le roi",
+          "icone": "couronne",
+          "reference": "2 Samuel 5:1–7:17",
+          "verset": [10, 5, 1, 7],
+          "recit": "Un jour, Saül et Jonathan meurent dans une bataille contre les Philistins. David en a beaucoup de peine : il pleure le roi et surtout son ami Jonathan. Il compose même un chant en leur honneur.\n\nDavid devient d'abord roi de la tribu de Juda, à Hébron. Plus tard, toutes les tribus d'Israël viennent le trouver et le reconnaissent comme roi. David a alors 30 ans, et il régnera 40 ans. Il prend la forteresse de Sion, à Jérusalem, et en fait sa capitale. Jéhovah est avec lui, et David devient de plus en plus puissant.\n\nDavid veut que Jéhovah soit au centre de la vie du peuple. Il fait transporter l'Arche de Jéhovah à Jérusalem, au milieu des cris de joie et du son des trompettes. David lui-même danse de toutes ses forces devant Jéhovah.\n\nPlus tard, David habite dans une belle maison en bois de cèdre. Il trouve que l'Arche de Dieu mérite elle aussi une maison. Il en parle au prophète Nathan. Jéhovah répond que ce n'est pas David qui lui construira un temple, mais son fils. Et il fait à David une promesse extraordinaire : son royaume durera pour toujours. Cette promesse s'accomplira avec Jésus, le descendant de David.",
+          "questions": [
+            {"id": "dav-4-1", "enonce": "Quel âge avait David quand il est devenu roi ?", "choix": ["17 ans", "20 ans", "30 ans", "40 ans"], "bonne": 2,
+             "explication": "David avait 30 ans quand il est devenu roi. Il a régné en tout 40 ans.", "reference": "2 Samuel 5:4", "verset": [10, 5, 4], "niveau": 2},
+            {"id": "dav-4-2", "enonce": "Quelle ville David a-t-il prise pour en faire sa capitale ?", "choix": ["Bethléem", "Hébron", "Jérusalem", "Jéricho"], "bonne": 2,
+             "explication": "David a pris la forteresse de Sion, à Jérusalem. La ville est devenue la capitale de son royaume.", "reference": "2 Samuel 5:6, 7", "verset": [10, 5, 6, 7], "niveau": 1},
+            {"id": "dav-4-3", "enonce": "Qu'est-ce que David a fait transporter à Jérusalem en dansant devant Jéhovah ?", "choix": ["L'Arche de Jéhovah", "Le trône de Saül", "L'épée de Goliath", "Une statue d'or"], "bonne": 0,
+             "explication": "David a fait transporter l'Arche de Jéhovah à Jérusalem. Il était si heureux qu'il dansait de toutes ses forces devant Jéhovah.", "reference": "2 Samuel 6:14, 15", "verset": [10, 6, 14, 15], "niveau": 1},
+            {"id": "dav-4-4", "type": "vrai_faux", "enonce": "Jéhovah a promis à David que son royaume durerait pour toujours.", "bonne": true,
+             "explication": "Par le prophète Nathan, Jéhovah a promis que le royaume de David durerait pour toujours. Cette promesse s'accomplit avec Jésus, le descendant de David.", "reference": "2 Samuel 7:12, 16", "verset": [10, 7, 12, 16], "niveau": 2}
+          ]
+        },
+        {
+          "id": "dav-5",
+          "titre": "Bath-Schéba et Nathan",
+          "icone": "parole",
+          "reference": "2 Samuel 11:1–12:14 ; Psaume 51",
+          "verset": [10, 12, 1, 13],
+          "recit": "Un printemps, l'armée d'Israël part en guerre, mais David reste à Jérusalem. Un soir, depuis le toit de son palais, il voit une très belle femme qui se lave. Il apprend qu'elle s'appelle Bath-Schéba et qu'elle est la femme d'Urie, un de ses soldats. David la fait venir quand même et commet l'adultère avec elle. Bientôt, elle attend un enfant.\n\nPour cacher sa faute, David fait pire encore. Il écrit au chef de l'armée de placer Urie là où le combat est le plus dur, puis de l'abandonner. Urie est tué. David épouse ensuite Bath-Schéba. Mais ce que David a fait déplaît beaucoup à Jéhovah.\n\nJéhovah envoie alors le prophète Nathan. Nathan raconte une histoire : un homme riche possédait de nombreux moutons, et un pauvre n'avait qu'une petite agnelle qu'il aimait beaucoup. Pour recevoir un visiteur, le riche a pris l'agnelle du pauvre. David s'indigne : cet homme mérite d'être puni ! Nathan lui répond que cet homme, c'est lui.\n\nDavid ne cherche pas d'excuses. Il reconnaît qu'il a péché contre Jéhovah. Il se repent profondément et demande à Dieu de lui donner un cœur pur. Jéhovah lui pardonne, mais David subira les conséquences de sa faute. Le psaume 51 montre ce que David a ressenti.",
+          "questions": [
+            {"id": "dav-5-1", "enonce": "Qui était le mari de Bath-Schéba ?", "choix": ["Joab", "Urie", "Nathan", "Abner"], "bonne": 1,
+             "explication": "Bath-Schéba était la femme d'Urie, un soldat de David. David a fait mourir Urie au combat pour cacher sa faute.", "reference": "2 Samuel 11:3", "verset": [10, 11, 3], "niveau": 1},
+            {"id": "dav-5-2", "enonce": "Quel prophète Jéhovah a-t-il envoyé pour reprendre David ?", "choix": ["Samuel", "Élie", "Nathan", "Jonas"], "bonne": 2,
+             "explication": "Jéhovah a envoyé le prophète Nathan. Avec une histoire, il a aidé David à comprendre la gravité de sa faute.", "reference": "2 Samuel 12:1", "verset": [10, 12, 1], "niveau": 1},
+            {"id": "dav-5-3", "enonce": "Dans l'histoire de Nathan, qu'avait pris l'homme riche au pauvre ?", "choix": ["Sa maison", "Son unique petite agnelle", "Son champ", "Son âne"], "bonne": 1,
+             "explication": "L'homme riche avait pris la seule petite agnelle du pauvre. David a compris que l'histoire parlait de lui.", "reference": "2 Samuel 12:1-4", "verset": [10, 12, 1, 4], "niveau": 1},
+            {"id": "dav-5-4", "type": "vrai_faux", "enonce": "Quand Nathan l'a repris, David a reconnu qu'il avait péché contre Jéhovah.", "bonne": true,
+             "explication": "David n'a pas cherché d'excuses : il a reconnu son péché. Jéhovah l'a pardonné parce qu'il s'est sincèrement repenti.", "reference": "2 Samuel 12:13", "verset": [10, 12, 13], "niveau": 1}
+          ]
+        },
+        {
+          "id": "dav-6",
+          "titre": "Absalom",
+          "icone": "arbre",
+          "reference": "2 Samuel 15:1–18:33",
+          "verset": [10, 15, 1, 14],
+          "recit": "Absalom, un des fils de David, est très beau. Dans tout Israël, personne n'est aussi admiré que lui, et il a une longue chevelure. Mais Absalom est orgueilleux et il veut prendre la place de son père.\n\nChaque matin, il se tient près de la porte de la ville. Quand quelqu'un vient demander au roi de juger une affaire, Absalom lui dit qu'il a raison, mais que personne ne l'écoutera. Il ajoute que s'il était juge, il lui rendrait justice. Il embrasse les gens et gagne ainsi le cœur de beaucoup d'Israélites.\n\nUn jour, Absalom se fait proclamer roi à Hébron. Beaucoup de gens le suivent. Pour éviter un massacre à Jérusalem, David quitte la ville avec ceux qui lui restent fidèles. Il monte la colline des Oliviers en pleurant, la tête couverte et pieds nus. Mais il fait confiance à Jéhovah.\n\nLa bataille a lieu dans une forêt. Avant le combat, David demande à ses chefs d'épargner son fils. Pendant la fuite, la tête d'Absalom se prend dans les branches d'un grand arbre, et il reste suspendu. Joab, le chef de l'armée, le tue malgré l'ordre du roi. Quand David apprend la nouvelle, il pleure : il aurait préféré mourir à la place de son fils. David reste roi jusqu'à la fin de sa vie, fidèle à Jéhovah.",
+          "questions": [
+            {"id": "dav-6-1", "enonce": "Comment Absalom a-t-il gagné le cœur des Israélites ?", "choix": ["En battant les Philistins", "En flattant ceux qui venaient voir le roi", "En distribuant de l'or", "En construisant un temple"], "bonne": 1,
+             "explication": "Absalom se tenait à la porte de la ville et flattait ceux qui venaient voir le roi. Il leur faisait croire qu'il serait un meilleur juge que David.", "reference": "2 Samuel 15:2-6", "verset": [10, 15, 2, 6], "niveau": 2},
+            {"id": "dav-6-2", "enonce": "Qu'a fait David quand Absalom s'est fait proclamer roi ?", "choix": ["Il l'a fait arrêter", "Il a quitté Jérusalem", "Il lui a donné sa couronne", "Il s'est caché dans le palais"], "bonne": 1,
+             "explication": "David a quitté Jérusalem avec ceux qui lui restaient fidèles, pour éviter que la ville soit frappée. Il a gardé sa confiance en Jéhovah.", "reference": "2 Samuel 15:13, 14", "verset": [10, 15, 13, 14], "niveau": 1},
+            {"id": "dav-6-3", "enonce": "Où Absalom est-il resté coincé pendant la bataille ?", "choix": ["Dans une rivière", "Dans les branches d'un grand arbre", "Dans une grotte", "Dans un puits"], "bonne": 1,
+             "explication": "La tête d'Absalom s'est prise dans les branches d'un grand arbre. Il est resté suspendu pendant que sa mule continuait son chemin.", "reference": "2 Samuel 18:9", "verset": [10, 18, 9], "niveau": 1},
+            {"id": "dav-6-4", "type": "vrai_faux", "enonce": "David s'est réjoui en apprenant la mort de son fils Absalom.", "bonne": false,
+             "explication": "David a pleuré son fils. Il a même dit qu'il aurait préféré mourir à sa place, malgré tout le mal qu'Absalom lui avait fait.", "reference": "2 Samuel 18:33", "verset": [10, 18, 33], "niveau": 1}
+          ]
+        }
+      ]
+    }
+  ]
+}

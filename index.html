@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bible en Jeu — Joue et apprends</title>
+  <meta name="description" content="Bible en Jeu : un jeu de quiz biblique gratuit, sans publicité, à jouer seul, en famille, entre amis ou en assemblée.">
+  <meta name="theme-color" content="#2A84F5">
+  <link rel="icon" href="images/icone.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="entete">
+      <img src="images/logo.png" alt="Bible en Jeu" width="320" height="320">
+      <p class="titre slogan">Joue et apprends</p>
+    </header>
+
+    <section class="carte" aria-labelledby="jouer">
+      <h2 id="jouer">Jouer</h2>
+      <p>Un quiz biblique gratuit et sans publicité : seul, en famille, entre amis ou en assemblée.</p>
+      <div class="boutons">
+        <a class="bouton" id="telecharger" href="https://github.com/Danbagalwa/bible-en-jeu/releases/latest/download/bible-en-jeu.apk">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
+          Android
+        </a>
+        <a class="bouton secondaire" href="jouer/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.1v13.8a1 1 0 0 0 1.5.9l10.9-6.9a1 1 0 0 0 0-1.7L9.5 4.2A1 1 0 0 0 8 5.1z"/></svg>
+          Jouer en ligne
+        </a>
+      </div>
+      <p class="version" id="version" aria-live="polite"></p>
+      <ul class="nouveautes petit" id="nouveautes" hidden></ul>
+    </section>
+
+    <section class="carte" aria-labelledby="installer">
+      <h2 id="installer">Installer sur Android</h2>
+      <ol>
+        <li>Touchez <strong>Android</strong> ci-dessus : le fichier <em>bible-en-jeu.apk</em> se télécharge.</li>
+        <li>Ouvrez-le depuis la notification ou le dossier « Téléchargements ».</li>
+        <li>La première fois, Android demande d'autoriser votre navigateur à installer des applications : acceptez,
+          puis touchez <strong>Installer</strong>.</li>
+      </ol>
+      <p class="petit">Les nouvelles questions arrivent toutes seules. Quand une nouvelle version du jeu sort,
+        l'application vous la propose au démarrage : un bouton suffit, vos parties et votre progression sont gardées.</p>
+      <p class="petit">Sur iPhone ou sur ordinateur, touchez <strong>Jouer en ligne</strong> : le jeu s'ouvre dans le
+        navigateur, sans rien installer.</p>
+    </section>
+
+    <section class="carte" aria-labelledby="contenu">
+      <h2 id="contenu">Dans le jeu</h2>
+      <ul class="atouts">
+        <li><strong>Des rubriques</strong>Personnages, lieux, événements… avec une explication après chaque réponse.</li>
+        <li><strong>Des parcours d'histoire</strong>Suivez Joseph, Moïse ou David, étape par étape.</li>
+        <li><strong>Le défi du jour</strong>5 questions, les mêmes pour tous, et une révision qui revient au bon moment.</li>
+        <li><strong>À plusieurs</strong>Sur le même téléphone, en face à face, en duel ou en partie animée sur grand écran.</li>
+      </ul>
+    </section>
+
+    <section class="carte" aria-labelledby="apropos">
+      <h2 id="apropos">À propos</h2>
+      <p>Bible en Jeu n'a pas été conçu par la Société Watch Tower, ni par l'organisation de Jéhovah. C'est un
+        programme privé, réalisé bénévolement par des frères désireux d'approfondir leur connaissance de la Bible et
+        d'aider les familles à l'étudier en s'amusant.</p>
+      <p class="petit">Les explications sont rédigées pour le jeu et donnent la référence biblique. Le jeu se joue
+        sans compte ; un compte, facultatif, sert aux classements et à retrouver sa progression.</p>
+    </section>
+
+    <footer class="pied">
+      <a href="confidentialite.html">Politique de confidentialité</a>
+    </footer>
+  </main>
+
+  <script>
+    // Dernière version publiée (écrite par tool/publier.ps1) : numéro, date et nouveautés.
+    fetch('version.json?t=' + Date.now())
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (v) {
+        if (!v) return;
+        var date = v.date ? ' du ' + new Date(v.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+        document.getElementById('version').textContent = 'Version ' + v.version + date;
+        if (v.apk) document.getElementById('telecharger').href = v.apk;
+        var liste = document.getElementById('nouveautes');
+        (v.nouveautes || []).slice(0, 5).forEach(function (n) {
+          var li = document.createElement('li');
+          li.textContent = n;
+          liste.appendChild(li);
+        });
+        if (liste.children.length) liste.hidden = false;
+      })
+      .catch(function () {});
+  </script>
+</body>
+</html>
