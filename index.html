@@ -20,9 +20,9 @@
       <h2 id="jouer">Jouer</h2>
       <p>Un quiz biblique gratuit et sans publicité : seul, en famille, entre amis ou en assemblée.</p>
       <div class="boutons">
-        <a class="bouton" id="telecharger" href="https://github.com/Danbagalwa/bible-en-jeu/releases/latest/download/bible-en-jeu.apk">
+        <a class="bouton" id="telecharger" href="https://github.com/Danbagalwa/bible-en-jeu/releases/latest/download/bible-en-jeu-arm64-v8a.apk">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
-          Android
+          <span id="libelle-android">Android</span>
         </a>
         <a class="bouton secondaire" href="jouer/">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.1v13.8a1 1 0 0 0 1.5.9l10.9-6.9a1 1 0 0 0 0-1.7L9.5 4.2A1 1 0 0 0 8 5.1z"/></svg>
@@ -30,13 +30,20 @@
         </a>
       </div>
       <p class="version" id="version" aria-live="polite"></p>
+      <p class="version" id="appareil"></p>
+      <details class="autres petit" id="autres" hidden>
+        <summary>Autres versions Android</summary>
+        <ul id="liste-apk"></ul>
+        <p>En cas de doute, prenez la version 64 bits : si le téléphone ne l'accepte pas
+          (« Application non installée »), prenez la version 32 bits.</p>
+      </details>
       <ul class="nouveautes petit" id="nouveautes" hidden></ul>
     </section>
 
     <section class="carte" aria-labelledby="installer">
       <h2 id="installer">Installer sur Android</h2>
       <ol>
-        <li>Touchez <strong>Android</strong> ci-dessus : le fichier <em>bible-en-jeu.apk</em> se télécharge.</li>
+        <li>Touchez <strong>Android</strong> ci-dessus : le fichier adapté à votre téléphone se télécharge.</li>
         <li>Ouvrez-le depuis la notification ou le dossier « Téléchargements ».</li>
         <li>La première fois, Android demande d'autoriser votre navigateur à installer des applications : acceptez,
           puis touchez <strong>Installer</strong>.</li>
@@ -72,23 +79,74 @@
   </main>
 
   <script>
-    // Dernière version publiée (écrite par tool/publier.ps1) : numéro, date et nouveautés.
-    fetch('version.json?t=' + Date.now())
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (v) {
-        if (!v) return;
-        var date = v.date ? ' du ' + new Date(v.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-        document.getElementById('version').textContent = 'Version ' + v.version + date;
-        if (v.apk) document.getElementById('telecharger').href = v.apk;
-        var liste = document.getElementById('nouveautes');
-        (v.nouveautes || []).slice(0, 5).forEach(function (n) {
-          var li = document.createElement('li');
-          li.textContent = n;
-          liste.appendChild(li);
-        });
-        if (liste.children.length) liste.hidden = false;
-      })
-      .catch(function () {});
+    // Dernière version publiée (version.json, écrit par tool/publier.ps1) et APK adapté au téléphone.
+    var LIBELLES = {
+      'arm64-v8a': '64 bits — presque tous les téléphones',
+      'armeabi-v7a': '32 bits — anciens téléphones',
+      'x86_64': 'Intel — tablettes Intel, émulateurs'
+    };
+
+    // Type de processeur probable. Le navigateur ne le dit pas toujours : par défaut, 64 bits.
+    function processeurProbable() {
+      var ua = navigator.userAgent || '';
+      if (!/Android/i.test(ua)) return Promise.resolve(null);
+      if (/x86_64|x86-64|Intel/i.test(ua)) return Promise.resolve('x86_64');
+      if (/armv7|armv8l/i.test(ua)) return Promise.resolve('armeabi-v7a');
+      var d = navigator.userAgentData;
+      if (!d || !d.getHighEntropyValues) return Promise.resolve('arm64-v8a');
+      return d.getHighEntropyValues(['architecture', 'bitness']).then(function (v) {
+        if (v.architecture === 'x86') return 'x86_64';
+        if (v.bitness === '32') return 'armeabi-v7a';
+        return 'arm64-v8a';
+      }).catch(function () { return 'arm64-v8a'; });
+    }
+
+    function mo(octets) { return octets ? ' · ' + Math.round(octets / 1000000) + ' Mo' : ''; }
+
+    Promise.all([
+      fetch('version.json?t=' + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }),
+      processeurProbable()
+    ]).then(function (res) {
+      var v = res[0], abi = res[1];
+      var bouton = document.getElementById('telecharger');
+      if (!abi) {
+        document.getElementById('appareil').textContent =
+          'Sur cet appareil, le plus simple est de jouer en ligne. L\'application Android s\'installe depuis un téléphone Android.';
+      }
+      if (!v) return;
+      var date = v.date ? ' du ' + new Date(v.date).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+      document.getElementById('version').textContent = 'Version ' + v.version + date;
+
+      var apks = v.apks || {};
+      var choisi = apks[abi || 'arm64-v8a'] || apks['arm64-v8a'];
+      if (choisi) {
+        bouton.href = choisi.url;
+        document.getElementById('libelle-android').textContent = 'Android' + mo(choisi.taille);
+        if (abi) document.getElementById('appareil').textContent = 'Version proposée pour votre téléphone : ' + LIBELLES[abi] + '.';
+      } else if (v.apk) {
+        bouton.href = v.apk;
+      }
+
+      var liste = document.getElementById('liste-apk');
+      Object.keys(LIBELLES).forEach(function (cle) {
+        if (!apks[cle]) return;
+        var li = document.createElement('li');
+        var a = document.createElement('a');
+        a.href = apks[cle].url;
+        a.textContent = LIBELLES[cle] + mo(apks[cle].taille);
+        li.appendChild(a);
+        liste.appendChild(li);
+      });
+      if (liste.children.length) document.getElementById('autres').hidden = false;
+
+      var nouveautes = document.getElementById('nouveautes');
+      (v.nouveautes || []).slice(0, 5).forEach(function (n) {
+        var li = document.createElement('li');
+        li.textContent = n;
+        nouveautes.appendChild(li);
+      });
+      if (nouveautes.children.length) nouveautes.hidden = false;
+    });
   </script>
 </body>
 </html>

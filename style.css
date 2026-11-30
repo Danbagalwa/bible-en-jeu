@@ -68,3 +68,8 @@ a { color: inherit; }
 .retour { display: inline-block; color: var(--blanc); font-weight: 600; margin-bottom: 16px; }
 
 @media (prefers-reduced-motion: reduce) { .bouton { transition: none; } }
+
+/* Autres versions Android (APK par type de processeur). */
+.autres { margin-top: 8px; }
+.autres summary { cursor: pointer; font-weight: 600; text-align: center; }
+.autres ul { margin: 8px 0; }

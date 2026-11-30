@@ -1,14 +1,29 @@
 {
-  "version": "1.0.0",
-  "build": 2,
-  "build_minimum": 1,
-  "date": "2026-11-30",
-  "apk": "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.0/bible-en-jeu.apk",
-  "sha256": "1167ece57a935f66012fcc1011fcdd2a78dbe8075d0a55b6ab8239da138c3cd5",
-  "nouveautes": [
-    "Première version publique de Bible en Jeu",
-    "Nouveau : 5e choix « Aucune de ces réponses » dans les QCM",
-    "Les questions peuvent ouvrir un verset ou une page de la bibliothèque en ligne jw.org",
-    "Mises à jour proposées directement dans l'application"
-  ]
+    "version":  "1.0.1",
+    "build":  3,
+    "build_minimum":  1,
+    "date":  "2026-11-30",
+    "apk":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.1/bible-en-jeu-arm64-v8a.apk",
+    "sha256":  "63fe1a561058df10ff9b34e2c5392f757c637b33dc88466d6b8a9ab98deaba9e",
+    "apks":  {
+                 "arm64-v8a":  {
+                                   "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.1/bible-en-jeu-arm64-v8a.apk",
+                                   "sha256":  "63fe1a561058df10ff9b34e2c5392f757c637b33dc88466d6b8a9ab98deaba9e",
+                                   "taille":  26547274
+                               },
+                 "armeabi-v7a":  {
+                                     "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.1/bible-en-jeu-armeabi-v7a.apk",
+                                     "sha256":  "fb3900271e1b7daef5bf3ffd94dec39f30e4f3c451076d5a6a441adf902f7a2f",
+                                     "taille":  24972728
+                                 },
+                 "x86_64":  {
+                                "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.1/bible-en-jeu-x86_64.apk",
+                                "sha256":  "927a835c45ee484457b2b67f3cef24e6bed78379cb216fce4c75966cd4382ef5",
+                                "taille":  27865099
+                            }
+             },
+    "nouveautes":  [
+                       "Téléchargement environ 3 fois plus léger : un fichier adapté à chaque téléphone",
+                       "Mises à jour plus rapides dans l\u0027application"
+                   ]
 }
