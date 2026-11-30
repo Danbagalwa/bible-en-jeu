@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adresse confirmée — Bible en Jeu</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2A84F5">
+  <link rel="icon" href="images/icone.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Page ouverte par le bouton « Confirmer mon adresse » de l'e-mail d'inscription (sur téléphone).
+       L'adresse est déjà confirmée par Supabase quand cette page s'affiche ; l'app se connecte seule au retour. -->
+  <main class="page">
+    <header class="entete">
+      <img src="images/logo.png" alt="Bible en Jeu" width="200" height="200" style="width:min(200px,60%)">
+    </header>
+    <section class="carte" style="text-align:center">
+      <h2 id="titre">Adresse confirmée !</h2>
+      <p id="texte">Merci. Retournez maintenant dans l'application <strong>Bible en Jeu</strong> :
+        la connexion se fait toute seule (sinon, touchez « J'ai confirmé par l'e-mail »).</p>
+      <p class="petit">Vous êtes sur ordinateur ? Vous pouvez aussi jouer directement en ligne.</p>
+      <div class="boutons" style="grid-template-columns:1fr">
+        <a class="bouton secondaire" href="jouer/">Jouer en ligne</a>
+      </div>
+    </section>
+  </main>
+  <script>
+    // Lien expiré ou déjà utilisé : Supabase ajoute « error_description » à l'adresse.
+    var p = new URLSearchParams(location.search + '&' + location.hash.replace(/^#/, ''));
+    if (p.get('error') || p.get('error_description')) {
+      document.getElementById('titre').textContent = 'Lien expiré';
+      document.getElementById('texte').textContent =
+        "Ce lien n'est plus valable. Dans l'application, touchez « Renvoyer le code » pour recevoir un nouvel e-mail.";
+    }
+    // Rien à garder dans l'adresse (code de connexion inutile ici).
+    history.replaceState(null, '', location.pathname);
+  </script>
+</body>
+</html>
