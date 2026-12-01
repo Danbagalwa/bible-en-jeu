@@ -1,33 +1,29 @@
 {
-    "version":  "1.0.2",
-    "build":  4,
+    "version":  "1.0.3",
+    "build":  5,
     "build_minimum":  1,
-    "date":  "2026-11-30",
-    "apk":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.2/bible-en-jeu-arm64-v8a.apk",
-    "sha256":  "34a4d2091fa33c53f19e299c9eedf77162b243a1598721829197a7ebd9247f40",
+    "date":  "2026-12-01",
+    "apk":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.3/bible-en-jeu-arm64-v8a.apk",
+    "sha256":  "3f6d66272bb385cea9c6bf2ab4b79dc7d59a74ab1e11780843b651f255ea31ae",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.2/bible-en-jeu-arm64-v8a.apk",
-                                   "sha256":  "34a4d2091fa33c53f19e299c9eedf77162b243a1598721829197a7ebd9247f40",
-                                   "taille":  26561082
+                                   "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.3/bible-en-jeu-arm64-v8a.apk",
+                                   "sha256":  "3f6d66272bb385cea9c6bf2ab4b79dc7d59a74ab1e11780843b651f255ea31ae",
+                                   "taille":  26561262
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.2/bible-en-jeu-armeabi-v7a.apk",
-                                     "sha256":  "0831d378bc44590421fc042a9afbf89a4d4679702ceae6ec98dcb35e32906c01",
-                                     "taille":  25035688
+                                     "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.3/bible-en-jeu-armeabi-v7a.apk",
+                                     "sha256":  "326f75ef873bd553959da236a26a173ae0b69443c7a8f5e43e2bef8e4bab754a",
+                                     "taille":  25035872
                                  },
                  "x86_64":  {
-                                "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.2/bible-en-jeu-x86_64.apk",
-                                "sha256":  "b3b3adae2c9ea29c4e218e2e89da5985a7d5aa3c669dbca3bcb54ee9312293ca",
-                                "taille":  28009979
+                                "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.3/bible-en-jeu-x86_64.apk",
+                                "sha256":  "1aee63fcb52967efce2abb965c5d4c2c9d8f048483a99914e72c4e2437b3e528",
+                                "taille":  28010163
                             }
              },
     "nouveautes":  [
-                       "Nouvel accueil : Jouer seul, À plusieurs, aide et paramètres en un geste",
-                       "Nouvelle rubrique « Toutes les rubriques »",
-                       "Questions mieux choisies : pas de répétition, les erreurs reviennent",
-                       "Confirmation du compte par code ou par le bouton de l\u0027e-mail, mot de passe oublié",
-                       "Le bouton retour ne fait plus quitter l\u0027application par erreur",
-                       "Sons réparés dans la version web"
+                       "Valider son compte d\u0027un seul geste : le bouton de l\u0027e-mail ouvre l\u0027application",
+                       "Mot de passe oublié : le bouton de l\u0027e-mail ouvre directement la page du nouveau mot de passe"
                    ]
 }
