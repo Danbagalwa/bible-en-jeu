@@ -2,15 +2,15 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.136a0638.bin",
-      "hash": "136a0638",
-      "size": 2500,
+      "url": "assets/AssetManifest.bin.3527a872.json",
+      "hash": "3527a872",
+      "size": 3338,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.bin.3de2e803.json",
-      "hash": "3de2e803",
-      "size": 3338,
+      "url": "assets/AssetManifest.e4910016.bin",
+      "hash": "e4910016",
+      "size": 2500,
       "urlHashed": true
     },
     {
@@ -74,15 +74,15 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/donnees/pack_demo.0fd9bb7a.json",
-      "hash": "0fd9bb7a",
-      "size": 48695,
+      "url": "assets/assets/donnees/pack_demo.354789e8.json",
+      "hash": "354789e8",
+      "size": 71497,
       "urlHashed": true
     },
     {
-      "url": "assets/assets/donnees/parcours.23adb2b7.json",
-      "hash": "23adb2b7",
-      "size": 81946,
+      "url": "assets/assets/donnees/parcours.efac73c5.json",
+      "hash": "efac73c5",
+      "size": 113654,
       "urlHashed": true
     },
     {
@@ -237,7 +237,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "52ef888b",
+      "hash": "c9ea8826",
       "size": 14579,
       "urlHashed": false
     },
@@ -339,7 +339,7 @@
     },
     {
       "url": "version.json",
-      "hash": "f489b03e",
+      "hash": "152a10e9",
       "size": 94,
       "urlHashed": false
     }

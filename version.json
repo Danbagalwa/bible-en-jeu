@@ -1,28 +1,29 @@
 {
-    "version":  "1.0.4",
-    "build":  6,
+    "version":  "1.0.5",
+    "build":  7,
     "build_minimum":  1,
     "date":  "2026-12-01",
-    "apk":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.4/bible-en-jeu-arm64-v8a.apk",
-    "sha256":  "66cd0e55b9848e6a7159067166f54764f2469cae7d16664269a47edae560fa5b",
+    "apk":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.5/bible-en-jeu-arm64-v8a.apk",
+    "sha256":  "c5e215fdc0b5847a01a7c4f72ef5beb77080a9b8c5ece70da9746822192841db",
     "apks":  {
                  "arm64-v8a":  {
-                                   "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.4/bible-en-jeu-arm64-v8a.apk",
-                                   "sha256":  "66cd0e55b9848e6a7159067166f54764f2469cae7d16664269a47edae560fa5b",
-                                   "taille":  26561262
+                                   "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.5/bible-en-jeu-arm64-v8a.apk",
+                                   "sha256":  "c5e215fdc0b5847a01a7c4f72ef5beb77080a9b8c5ece70da9746822192841db",
+                                   "taille":  26570926
                                },
                  "armeabi-v7a":  {
-                                     "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.4/bible-en-jeu-armeabi-v7a.apk",
-                                     "sha256":  "88939d5bbc132bdd779bd28d6cdb55e8f5d52c72bc4fec2a19cfd884607125be",
-                                     "taille":  25052256
+                                     "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.5/bible-en-jeu-armeabi-v7a.apk",
+                                     "sha256":  "6817f877f38bbd42bd0bbaeafa9cdb23c6962518dd06cfa3106c3c6522332685",
+                                     "taille":  25061920
                                  },
                  "x86_64":  {
-                                "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.4/bible-en-jeu-x86_64.apk",
-                                "sha256":  "e598bdaaeb27347235c6b237a0f266b7ead132467c40a1b0a02fa0852e83bd92",
-                                "taille":  28010163
+                                "url":  "https://github.com/Danbagalwa/bible-en-jeu/releases/download/v1.0.5/bible-en-jeu-x86_64.apk",
+                                "sha256":  "d3711c48ee4d2e685e18ca090c520f11f1ee741a4382f7eefc55bec57843cfe6",
+                                "taille":  28019827
                             }
              },
     "nouveautes":  [
-                       "Parcours : le bouton Suivant reste toujours visible en bas de l\u0027écran"
+                       "Explications plus complètes après chaque réponse",
+                       "Nouvelles questions et nouveaux parcours"
                    ]
 }
