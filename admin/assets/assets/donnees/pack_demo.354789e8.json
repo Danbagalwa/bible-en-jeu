@@ -1,0 +1,1987 @@
+{
+  "version": 2,
+  "note": "Pack de base installé avec l'app : 100 questions choisies dans la banque rédigée avec Claude. Références : La Bible. Traduction du monde nouveau (2018). À faire relire.",
+  "rubriques": [
+    {
+      "id": "personnages",
+      "nom": "Personnages",
+      "couleur": "rose",
+      "ordre": 0,
+      "questions": [
+        {
+          "id": "cof-116",
+          "enonce": "Qui suis-je ? J'ai exploré Canaan avec 11 autres hommes. / Avec Josué, j'ai donné un bon rapport. / À 85 ans, je me suis encore battu pour Jéhovah.",
+          "choix": [
+            "Josué",
+            "Caleb",
+            "Gédéon",
+            "Aaron"
+          ],
+          "bonne": 1,
+          "explication": "C'était Caleb. Avec Josué, il était le seul des 12 espions à dire que le peuple pouvait entrer en Canaan avec l'aide de Jéhovah. Jéhovah a dit qu'il avait un autre état d'esprit et lui obéissait sans réserve, et à 85 ans Caleb se sentait encore assez fort pour combattre.",
+          "reference": "Nombres 14:24, Josué 14:10-12",
+          "verset": [
+            4,
+            14,
+            24
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-122",
+          "enonce": "Quelle femme Déborah et Barak ont-ils appelée « la plus bénie des femmes » dans leur chant ?",
+          "choix": [
+            "Jael",
+            "Rahab",
+            "Déborah",
+            "Ruth"
+          ],
+          "bonne": 0,
+          "explication": "C'est Jael qui a été appelée ainsi. Sissera, le cruel chef de l'armée cananéenne, s'était réfugié dans sa tente après sa défaite, et elle l'a tué. Déborah et Barak ont ensuite chanté la victoire que Jéhovah avait donnée à son peuple.",
+          "reference": "Juges 5:24",
+          "verset": [
+            7,
+            5,
+            24
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-127",
+          "enonce": "Comment se conduisaient les fils d'Héli pendant que Samuel grandissait au tabernacle ?",
+          "choix": [
+            "Ils servaient Jéhovah fidèlement",
+            "Ils enseignaient la Loi à Samuel",
+            "Ils étaient partis à la guerre",
+            "Ils étaient corrompus et volaient les sacrifices"
+          ],
+          "bonne": 3,
+          "explication": "Hofni et Finéas méprisaient les offrandes faites à Jéhovah. Samuel, lui, est resté fidèle dans ce milieu corrompu.",
+          "reference": "1 Samuel 2:12-17, 26",
+          "verset": [
+            9,
+            2,
+            12,
+            17
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-213",
+          "enonce": "Où le petit Joas a-t-il été caché pendant six ans ?",
+          "choix": [
+            "En Égypte",
+            "Dans le temple de Jéhovah",
+            "Chez un berger",
+            "Dans une grotte"
+          ],
+          "bonne": 1,
+          "explication": "Joas a été caché dans la maison de Jéhovah. Quand la reine Athalie a fait tuer la famille royale, sa tante l'a sauvé, et le grand prêtre Joad et sa femme Josabeth l'ont protégé pendant six ans. À sept ans, Joas a été proclamé roi.",
+          "reference": "2 Rois 11:2, 3",
+          "verset": [
+            12,
+            11,
+            2,
+            3
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-022-1",
+          "enonce": "Qu'ont fait Moïse et les Israélites après la traversée de la mer Rouge ?",
+          "choix": [
+            "Ils sont retournés en Égypte",
+            "Ils ont chanté pour remercier Jéhovah",
+            "Ils se sont disputés",
+            "Ils ont construit une ville"
+          ],
+          "bonne": 1,
+          "explication": "Ils ont chanté pour remercier Jéhovah, qui venait de les sauver de l'armée de Pharaon. Miriam, la sœur d'Aaron, a pris un tambourin, et les femmes ont dansé avec elle. Jéhovah mérite qu'on le remercie pour ce qu'il fait.",
+          "reference": "Exode 15:1, 20, 21",
+          "verset": [
+            2,
+            15,
+            1,
+            21
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-023-2",
+          "enonce": "Qu'ont répondu les Israélites quand Jéhovah a proposé qu'ils deviennent son peuple ?",
+          "choix": [
+            "Nous voulons rentrer en Égypte",
+            "Nous voulons un roi",
+            "Nous allons réfléchir",
+            "Nous ferons tout ce que Jéhovah a dit"
+          ],
+          "bonne": 3,
+          "explication": "Au mont Sinaï, le peuple a répondu tous ensemble : « Nous ferons tout ce que Jéhovah a dit. » Ils ont fait cette promesse deux fois, avant et après que Moïse leur a rapporté les lois de Jéhovah. C'était le début d'une alliance entre Jéhovah et Israël.",
+          "reference": "Exode 19:8, 24:3",
+          "verset": [
+            2,
+            19,
+            8
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-025-5",
+          "enonce": "Qu'est-ce qui indiquait aux Israélites quand ils devaient lever le camp ?",
+          "choix": [
+            "Un message d'un ange",
+            "Le son d'une trompette au hasard",
+            "La nuée au-dessus du tabernacle se levait",
+            "Le coucher du soleil"
+          ],
+          "bonne": 2,
+          "explication": "Quand la nuée qui était au-dessus du tabernacle se levait, les Israélites levaient le camp. Si la nuée restait, ils restaient aussi, et la nuit, elle ressemblait à du feu. Jéhovah guidait lui-même son peuple dans le désert.",
+          "reference": "Exode 40:36, 37",
+          "verset": [
+            2,
+            40,
+            36,
+            37
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-031-4",
+          "enonce": "Qu'est-ce que Josué a demandé à Jéhovah pendant la bataille de Gabaon ?",
+          "choix": [
+            "Que les murailles tombent",
+            "Que le soleil s'arrête",
+            "Que la mer s'ouvre",
+            "Qu'il pleuve"
+          ],
+          "bonne": 1,
+          "explication": "Josué a demandé que le soleil s'arrête au-dessus de Gabaon, et que la lune s'arrête aussi. Le soleil est resté dans le ciel presque une journée entière, et Israël a pu gagner la bataille. Ce jour-là, Jéhovah combattait pour son peuple.",
+          "reference": "Josué 10:12, 13",
+          "verset": [
+            6,
+            10,
+            12,
+            13
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-040-2",
+          "enonce": "Que faisait David quand Samuel est venu chez Jessé ?",
+          "choix": [
+            "Il combattait les Philistins",
+            "Il étudiait la Loi",
+            "Il jouait de la harpe au palais",
+            "Il gardait les moutons"
+          ],
+          "bonne": 3,
+          "explication": "David gardait les moutons de son père. C'était le plus jeune des fils de Jessé, et on ne l'avait même pas appelé quand Samuel est venu. Pourtant, c'est lui que Jéhovah avait choisi comme roi, car Jéhovah regarde le cœur.",
+          "reference": "1 Samuel 16:11",
+          "verset": [
+            9,
+            16,
+            11
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-046-4",
+          "enonce": "Qu'a fait Élie quand la pluie est revenue ?",
+          "choix": [
+            "Il s'est caché",
+            "Il est monté au ciel",
+            "Il est rentré chez lui",
+            "Il a couru devant le char d'Achab"
+          ],
+          "bonne": 3,
+          "explication": "Après trois ans et demi de sécheresse, une grosse pluie est enfin tombée. Achab est parti en char vers Jizreel, mais Élie a couru devant lui tout le long du chemin. La force de Jéhovah était sur lui.",
+          "reference": "1 Rois 18:45, 46",
+          "verset": [
+            11,
+            18,
+            45,
+            46
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-057-1",
+          "enonce": "Quelle excuse Jérémie a-t-il donnée quand Jéhovah l'a choisi ?",
+          "choix": [
+            "Il n'était pas lévite",
+            "Il était trop jeune",
+            "Il était malade",
+            "Il était trop vieux"
+          ],
+          "bonne": 1,
+          "explication": "Jérémie a dit qu'il n'était qu'un garçon et qu'il ne savait pas parler. Jéhovah lui a répondu de ne pas avoir peur, car il serait avec lui et lui dirait quoi dire. Jéhovah donne la force à ceux qu'il envoie, même aux jeunes.",
+          "reference": "Jérémie 1:6-8",
+          "verset": [
+            24,
+            1,
+            6,
+            8
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-087-4",
+          "enonce": "Selon Jésus, à quoi reconnaîtra-t-on ses disciples ?",
+          "choix": [
+            "À leurs vêtements",
+            "À leurs longues prières",
+            "À leurs miracles",
+            "À l'amour qu'ils ont les uns pour les autres"
+          ],
+          "bonne": 3,
+          "explication": "Jésus a dit qu'on reconnaîtrait ses disciples à l'amour qu'ils ont les uns pour les autres. C'est son nouveau commandement, donné à ses apôtres le dernier soir : s'aimer comme lui les avait aimés. Cet amour est le vrai signe des chrétiens.",
+          "reference": "Jean 13:34, 35",
+          "verset": [
+            43,
+            13,
+            34,
+            35
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-090-4",
+          "enonce": "Qu'a promis Jésus au malfaiteur qui lui a demandé de se souvenir de lui ?",
+          "choix": [
+            "Qu'il irait au Temple",
+            "Qu'il serait libéré",
+            "Qu'il serait roi",
+            "Qu'il serait avec lui dans le paradis"
+          ],
+          "bonne": 3,
+          "explication": "Pendant que l'autre malfaiteur se moquait de Jésus, celui-ci a reconnu que Jésus n'avait rien fait de mal. Jésus lui a promis qu'il serait avec lui dans le Paradis. Même à ce moment terrible, Jésus a pensé aux autres.",
+          "reference": "Luc 23:42, 43",
+          "verset": [
+            42,
+            23,
+            42,
+            43
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-204",
+          "type": "vrai_faux",
+          "enonce": "Après la mort de Nabal, David a épousé Abigaïl.",
+          "bonne": true,
+          "explication": "C'est vrai. Abigaïl avait empêché David de se venger de Nabal en lui apportant de la nourriture et en lui parlant avec humilité. Après la mort de Nabal, David a admiré sa sagesse et son courage et l'a demandée en mariage.",
+          "reference": "1 Samuel 25:39-42",
+          "verset": [
+            9,
+            25,
+            39,
+            42
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-219",
+          "type": "vrai_faux",
+          "enonce": "Esther a risqué sa vie en se présentant devant le roi sans avoir été invitée.",
+          "bonne": true,
+          "explication": "Vrai. Elle a dit : « Si je dois mourir, alors je mourrai. » Le roi lui a tendu son sceptre d'or.",
+          "reference": "Esther 4:11, 16, 5:2",
+          "verset": [
+            17,
+            4,
+            11,
+            16
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-303",
+          "type": "vrai_faux",
+          "enonce": "Un ange a dit à Joseph, dans un rêve, de prendre Marie chez lui.",
+          "bonne": true,
+          "explication": "Vrai. Joseph pensait divorcer en secret, mais il a obéi à l'ange et a pris soin de Marie et de Jésus.",
+          "reference": "Matthieu 1:19-24",
+          "verset": [
+            40,
+            1,
+            19,
+            24
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-003-3",
+          "type": "vrai_faux",
+          "enonce": "Quand Jéhovah a interrogé Adam, celui-ci a reconnu sa faute sans accuser personne.",
+          "bonne": false,
+          "explication": "C'est faux. Adam a accusé Ève, qu'il appelait « la femme que tu m'as donnée », et Ève a accusé le serpent. Aucun des deux n'a voulu reconnaître sa faute.",
+          "reference": "Genèse 3:12, 13",
+          "verset": [
+            1,
+            3,
+            12,
+            13
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-062-4",
+          "type": "vrai_faux",
+          "enonce": "Une fois guéri, Nabuchodonosor a loué le Roi des cieux.",
+          "bonne": true,
+          "explication": "C'est vrai. Pendant un temps, Nabuchodonosor a perdu la raison et a vécu comme un animal, mangeant de l'herbe. Une fois guéri, il a loué le Roi des cieux et a retrouvé son royaume. Il avait appris que Jéhovah peut humilier les orgueilleux.",
+          "reference": "Daniel 4:34-37",
+          "verset": [
+            27,
+            4,
+            34,
+            37
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "per-119",
+          "type": "vrai_faux",
+          "enonce": "Shadrak, Méshak et Abed-Négo ont accepté de s'incliner devant la statue une seule fois pour sauver leur vie.",
+          "bonne": false,
+          "explication": "Ils ont refusé. Ils étaient sûrs que Jéhovah pouvait les sauver, et décidés à lui rester fidèles même s'il ne le faisait pas.",
+          "reference": "Daniel 3:16-18",
+          "verset": [
+            27,
+            3,
+            16,
+            18
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "chr-711",
+          "type": "chronologie",
+          "enonce": "Remets dans l'ordre ces étapes de l'histoire d'Esther.",
+          "elements": [
+            "Esther devient reine",
+            "Aman prépare son complot contre les Juifs",
+            "Esther se présente devant le roi sans être invitée",
+            "Aman est pendu"
+          ],
+          "explication": "Esther a d'abord été choisie comme reine. Puis Aman a préparé un complot pour faire tuer tous les Juifs. Esther a risqué sa vie en allant voir le roi sans être invitée, elle a dénoncé Aman, et c'est lui qui a été pendu.",
+          "reference": "Esther 2:17, Esther 3:6, Esther 5:1, 2, Esther 7:10",
+          "verset": [
+            17,
+            2,
+            17
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "chr-713",
+          "type": "chronologie",
+          "enonce": "Remets dans l'ordre ces évènements de l'enfance de Jésus.",
+          "elements": [
+            "Jésus naît à Bethléem",
+            "Les astrologues rendent visite à Jésus",
+            "Joseph s'enfuit en Égypte avec sa famille",
+            "La famille s'installe à Nazareth"
+          ],
+          "explication": "Après la visite des astrologues, l'ange a averti Joseph du danger. Au retour d'Égypte, la famille s'est installée à Nazareth.",
+          "reference": "Luc 2:7, Matthieu 2:11, Matthieu 2:14, Matthieu 2:23",
+          "verset": [
+            42,
+            2,
+            7
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "ass-710",
+          "type": "association",
+          "enonce": "Relie chaque personnage à son métier.",
+          "paires": [
+            [
+              "Pierre",
+              "pêcheur"
+            ],
+            [
+              "Joseph, le mari de Marie",
+              "charpentier"
+            ],
+            [
+              "Luc",
+              "médecin"
+            ],
+            [
+              "Paul",
+              "fabricant de tentes"
+            ]
+          ],
+          "explication": "Pierre était pêcheur, Joseph, le mari de Marie, était charpentier, Luc était médecin et Paul fabriquait des tentes. Ces hommes avaient un vrai métier, mais ils ont mis le service de Jéhovah en premier.",
+          "reference": "Matthieu 4:18, Matthieu 13:55, Colossiens 4:14, Actes 18:3",
+          "verset": [
+            40,
+            4,
+            18
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "com-124",
+          "enonce": "Comment Rahab a-t-elle aidé les espions à quitter Jéricho ?",
+          "choix": [
+            "Elle les a déguisés en marchands",
+            "Elle les a fait sortir par la porte de la ville",
+            "Elle les a cachés dans une charrette",
+            "Elle les a fait descendre par la fenêtre avec une corde"
+          ],
+          "bonne": 3,
+          "explication": "Elle les a fait descendre par la fenêtre avec une corde. Sa maison était construite dans la muraille de Jéricho, ce qui a permis aux espions de sortir sans passer par la porte. Rahab a fait confiance à Jéhovah, et sa famille a été sauvée.",
+          "reference": "Josué 2:15",
+          "verset": [
+            6,
+            2,
+            15
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-131",
+          "enonce": "Qu'a utilisé Gédéon pour demander un signe à Jéhovah ?",
+          "choix": [
+            "Un bâton planté en terre",
+            "Une peau de mouton laissée dehors la nuit",
+            "Une coupe remplie d'eau",
+            "Une pierre posée sur l'autel"
+          ],
+          "bonne": 1,
+          "explication": "Gédéon a laissé une peau de mouton dehors la nuit. La première fois, la peau était trempée de rosée et le sol sec, la nuit suivante, ce fut l'inverse. Jéhovah a patiemment rassuré Gédéon avant la bataille contre Madian.",
+          "reference": "Juges 6:36-40",
+          "verset": [
+            7,
+            6,
+            36,
+            40
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-209",
+          "enonce": "Quelle faveur David a-t-il accordée à Mefibosheth ?",
+          "choix": [
+            "Recevoir la ville d'Hébron",
+            "Devenir chef de son armée",
+            "Manger tous les jours à sa table",
+            "Épouser sa fille"
+          ],
+          "bonne": 2,
+          "explication": "David a permis à Mefibosheth, le fils de son ami Jonathan, de manger tous les jours à sa table. Il lui a aussi rendu les terres de son grand-père Saül. David a montré un amour fidèle en souvenir de Jonathan.",
+          "reference": "2 Samuel 9:7, 13",
+          "verset": [
+            10,
+            9,
+            7,
+            13
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-212",
+          "enonce": "Quelle reine a juré de faire tuer Élie après le mont Carmel ?",
+          "choix": [
+            "Jézabel",
+            "Athalie",
+            "Vashti",
+            "Maaka"
+          ],
+          "bonne": 0,
+          "explication": "C'est la reine Jézabel. Furieuse qu'Élie ait fait tuer les prophètes de Baal, elle a juré de le faire mourir. Effrayé, Élie s'est enfui dans le désert, mais Jéhovah l'a écouté et l'a réconforté.",
+          "reference": "1 Rois 19:1-4",
+          "verset": [
+            11,
+            19,
+            1,
+            4
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-308",
+          "enonce": "Comment Jean le Baptiseur est-il mort ?",
+          "choix": [
+            "Il a été décapité sur l'ordre d'Hérode",
+            "Il a été crucifié",
+            "Il est mort de vieillesse",
+            "Il a été lapidé"
+          ],
+          "bonne": 0,
+          "explication": "Jean avait dit à Hérode qu'il n'avait pas le droit d'épouser la femme de son frère. Poussée par sa mère Hérodiade, sa fille a demandé la tête de Jean, et Hérode a cédé pour ne pas perdre la face. Jean a été décapité en prison.",
+          "reference": "Marc 6:24-28",
+          "verset": [
+            41,
+            6,
+            24,
+            28
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-319",
+          "enonce": "Que signifie le surnom « Barnabé » ?",
+          "choix": [
+            "Fils de tonnerre",
+            "Ami fidèle",
+            "Fils de consolation",
+            "Homme de paix"
+          ],
+          "bonne": 2,
+          "explication": "Barnabé signifie « Fils de consolation ». Les apôtres l'ont surnommé ainsi parce qu'il savait encourager les autres. Il a aussi vendu un champ et donné l'argent pour aider ses frères.",
+          "reference": "Actes 4:36",
+          "verset": [
+            44,
+            4,
+            36
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-020-2",
+          "enonce": "Combien de jours l'obscurité a-t-elle couvert l'Égypte ?",
+          "choix": [
+            "1 jour",
+            "3 jours",
+            "40 jours",
+            "7 jours"
+          ],
+          "bonne": 1,
+          "explication": "Pendant la neuvième plaie, une obscurité épaisse a couvert l'Égypte pendant 3 jours. Les Égyptiens ne pouvaient même pas se voir les uns les autres. Mais les Israélites avaient de la lumière là où ils habitaient.",
+          "reference": "Exode 10:22, 23",
+          "verset": [
+            2,
+            10,
+            22,
+            23
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-037-3",
+          "enonce": "Quels rôles Samuel a-t-il remplis en grandissant ?",
+          "choix": [
+            "Prophète et juge",
+            "Soldat et berger",
+            "Scribe et lévite",
+            "Roi et prêtre"
+          ],
+          "bonne": 0,
+          "explication": "Samuel est devenu prophète et juge d'Israël. Tout le peuple savait que Jéhovah l'avait choisi pour transmettre ses messages. Samuel a servi Jéhovah fidèlement depuis son enfance jusqu'à sa vieillesse.",
+          "reference": "1 Samuel 3:20, 7:6",
+          "verset": [
+            9,
+            3,
+            20
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-038-1",
+          "enonce": "Combien de pièces d'argent les seigneurs philistins ont-ils promises en tout à Dalila ?",
+          "choix": [
+            "5 500",
+            "1 000",
+            "10 000",
+            "30"
+          ],
+          "bonne": 0,
+          "explication": "Chacun des seigneurs philistins devait donner 1 100 pièces d'argent à Dalila, soit 5 500 en tout. En échange, elle devait découvrir le secret de la force de Samson. Elle a choisi l'argent plutôt que la fidélité.",
+          "reference": "Juges 16:5",
+          "verset": [
+            7,
+            16,
+            5
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-077-3",
+          "enonce": "Quelle sorte d'eau Jésus a-t-il proposée à la Samaritaine ?",
+          "choix": [
+            "De l'eau vive",
+            "De l'eau du Jourdain",
+            "De l'eau de pluie",
+            "De l'eau bénite"
+          ],
+          "bonne": 0,
+          "explication": "Au puits, Jésus a proposé de l'eau vive à la Samaritaine. Il ne parlait pas d'eau ordinaire, mais de ce qui mène à la vie éternelle. Celui qui boit cette eau n'aura plus jamais soif.",
+          "reference": "Jean 4:10, 14",
+          "verset": [
+            43,
+            4,
+            10,
+            14
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-079-1",
+          "enonce": "Comment les amis du paralysé l'ont-ils amené jusqu'à Jésus ?",
+          "choix": [
+            "Ils l'ont porté par la fenêtre",
+            "Ils l'ont mis dans une barque",
+            "Ils l'ont descendu par un trou dans le toit",
+            "Ils ont attendu dehors toute la nuit"
+          ],
+          "bonne": 2,
+          "explication": "La foule était si grande qu'on ne pouvait pas passer par la porte. Les amis du paralysé ont donc ouvert le toit et l'ont descendu devant Jésus. Voyant leur foi, Jésus a pardonné ses péchés et l'a guéri.",
+          "reference": "Marc 2:3, 4",
+          "verset": [
+            41,
+            2,
+            3,
+            4
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-102-3",
+          "enonce": "Combien de personnes Jean a-t-il vues avec l'Agneau sur le mont Sion ?",
+          "choix": [
+            "Une foule innombrable",
+            "144 000",
+            "12 000",
+            "70 000"
+          ],
+          "bonne": 1,
+          "explication": "Jean a vu 144 000 personnes debout avec l'Agneau, Jésus, sur le mont Sion. Elles portaient sur le front le nom de Jésus et celui de son Père. Elles régneront avec Jésus dans le Royaume de Dieu.",
+          "reference": "Révélation 14:1",
+          "verset": [
+            66,
+            14,
+            1
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "per-114",
+          "enonce": "Quel couple a accueilli Paul à Corinthe et fabriquait des tentes comme lui ?",
+          "choix": [
+            "Ananias et Saphira",
+            "Aquilas et Priscille",
+            "Zacharie et Élisabeth",
+            "Joseph et Marie"
+          ],
+          "bonne": 1,
+          "explication": "Aquilas et Priscille exerçaient le même métier que Paul. Ils ont travaillé avec lui et l'ont soutenu dans le ministère.",
+          "reference": "Actes 18:2, 3",
+          "verset": [
+            44,
+            18,
+            2,
+            3
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-015-5",
+          "type": "vrai_faux",
+          "enonce": "Joseph a dit à ses frères que c'était Dieu qui l'avait envoyé en Égypte pour sauver des vies.",
+          "bonne": true,
+          "explication": "C'est vrai. Joseph aurait pu se venger de ses frères qui l'avaient vendu. Au lieu de cela, il leur a dit que Dieu l'avait envoyé en Égypte pour sauver des vies pendant la famine, puis il leur a pardonné et les a rassurés.",
+          "reference": "Genèse 45:5-8",
+          "verset": [
+            1,
+            45,
+            5,
+            8
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-086-5",
+          "type": "vrai_faux",
+          "enonce": "Après la résurrection de Lazare, les chefs religieux ont voulu tuer Lazare aussi.",
+          "bonne": true,
+          "explication": "C'est vrai. Les chefs des prêtres ont décidé de tuer Lazare aussi, parce que beaucoup de gens croyaient en Jésus à cause de lui. Lazare ressuscité était une preuve vivante que Jésus venait de Dieu.",
+          "reference": "Jean 12:10, 11",
+          "verset": [
+            43,
+            12,
+            10,
+            11
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-093-5",
+          "type": "vrai_faux",
+          "enonce": "Jésus a dit à ses apôtres de quitter Jérusalem tout de suite après son départ.",
+          "bonne": false,
+          "explication": "C'est faux. Jésus a dit à ses apôtres de ne pas quitter Jérusalem. Ils devaient y attendre l'esprit saint que le Père avait promis, et ils l'ont reçu quelques jours plus tard, à la Pentecôte.",
+          "reference": "Actes 1:4",
+          "verset": [
+            44,
+            1,
+            4
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-097-6",
+          "type": "vrai_faux",
+          "enonce": "Corneille et ceux qui étaient avec lui ont reçu de l'esprit saint avant d'être baptisés.",
+          "bonne": true,
+          "explication": "C'est vrai. Pendant que Pierre parlait chez Corneille, un officier romain, l'esprit saint est venu sur tous ceux qui écoutaient. Pierre a alors ordonné qu'ils soient baptisés. Jéhovah montrait que des non-Juifs pouvaient aussi devenir chrétiens.",
+          "reference": "Actes 10:44-48",
+          "verset": [
+            44,
+            10,
+            44,
+            48
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "chr-704",
+          "type": "chronologie",
+          "enonce": "Remets dans l'ordre ces étapes de la vie d'Abraham.",
+          "elements": [
+            "Abraham quitte Our",
+            "Abraham descend en Égypte à cause d'une famine",
+            "Abraham délivre son neveu Loth",
+            "Abraham est prêt à offrir Isaac"
+          ],
+          "explication": "Abraham a d'abord quitté Our sur l'ordre de Jéhovah. Une famine l'a ensuite fait descendre en Égypte, puis il a libéré son neveu Loth enlevé par des rois. Bien plus tard, sa foi a été mise à l'épreuve quand il a été prêt à offrir Isaac.",
+          "reference": "Genèse 12:1, Genèse 12:10, Genèse 14:14-16, Genèse 22:1-12",
+          "verset": [
+            1,
+            12,
+            1
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "chr-709",
+          "type": "chronologie",
+          "enonce": "Remets dans l'ordre ces moments de la vie d'Élie.",
+          "elements": [
+            "Des corbeaux nourrissent Élie",
+            "Élie séjourne chez la veuve de Sarepta",
+            "Élie affronte les prophètes de Baal au mont Carmel",
+            "Élie est emporté dans une tempête de vent"
+          ],
+          "explication": "Pendant la sécheresse, Élie a d'abord été nourri près d'un ravin, puis à Sarepta. Ensuite est venu le mont Carmel, et bien plus tard Élisée l'a vu emporté.",
+          "reference": "1 Rois 17:4-6, 1 Rois 17:9, 1 Rois 18:19, 2 Rois 2:11",
+          "verset": [
+            11,
+            17,
+            4,
+            6
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "chr-712",
+          "type": "chronologie",
+          "enonce": "Remets dans l'ordre ces étapes du travail de Néhémie.",
+          "elements": [
+            "Néhémie apprend que Jérusalem est en ruines",
+            "Néhémie demande la permission au roi",
+            "Néhémie inspecte la muraille la nuit",
+            "La muraille est achevée en 52 jours"
+          ],
+          "explication": "Néhémie a pleuré et prié en apprenant que Jérusalem était en ruines. Il a demandé au roi la permission d'y aller, puis il a inspecté la muraille de nuit. Malgré les opposants, la muraille a été achevée en 52 jours.",
+          "reference": "Néhémie 1:3, 4, Néhémie 2:5, Néhémie 2:12-15, Néhémie 6:15",
+          "verset": [
+            16,
+            1,
+            3,
+            4
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-006-5",
+          "type": "chronologie",
+          "enonce": "Remets ces événements du Déluge dans l'ordre.",
+          "elements": [
+            "Jéhovah ferme la porte",
+            "La pluie tombe pendant 40 jours",
+            "L'arche s'arrête sur une montagne",
+            "Noé offre un sacrifice"
+          ],
+          "explication": "Jéhovah a fermé la porte de l'arche, puis la pluie est tombée pendant 40 jours. Quand les eaux ont baissé, l'arche s'est arrêtée sur une montagne. En sortant, Noé a offert un sacrifice pour remercier Jéhovah.",
+          "reference": "Genèse 7:16–8:20",
+          "verset": [
+            1,
+            7,
+            16
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-045-4",
+          "type": "association",
+          "enonce": "Associe chaque roi à ce qu'il a fait.",
+          "paires": [
+            [
+              "Salomon",
+              "A demandé la sagesse"
+            ],
+            [
+              "Roboam",
+              "A suivi les conseils des jeunes"
+            ],
+            [
+              "Jéroboam",
+              "A fabriqué deux veaux en or"
+            ],
+            [
+              "Achab",
+              "A épousé Jézabel"
+            ]
+          ],
+          "explication": "Salomon a demandé la sagesse, mais après lui, Roboam a suivi les conseils durs des jeunes, et le royaume s'est divisé. Jéroboam a fabriqué deux veaux en or pour que le peuple n'aille plus à Jérusalem. Plus tard, Achab a épousé Jézabel et a servi Baal.",
+          "reference": "1 Rois 3:9, 12:14, 28, 16:31",
+          "verset": [
+            11,
+            3,
+            9
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "cou-148",
+          "enonce": "Qu'ont crié les hommes de Gédéon en attaquant le camp madianite ?",
+          "choix": [
+            "« L'épée de Jéhovah et de Gédéon ! »",
+            "« Jéhovah est notre bannière ! »",
+            "« Jéhovah combat pour nous ! »",
+            "« Pour Jéhovah et pour Israël ! »"
+          ],
+          "bonne": 0,
+          "explication": "Ils ont brisé leurs jarres, levé leurs torches, sonné du cor et crié : « L'épée de Jéhovah et de Gédéon ! »",
+          "reference": "Juges 7:20",
+          "verset": [
+            7,
+            7,
+            20
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "cou-203",
+          "enonce": "Comment s'appelle le chant de deuil que David a composé pour Saül et Jonathan ?",
+          "choix": [
+            "« L'Épée »",
+            "« Le Lion »",
+            "« L'Arc »",
+            "« La Fronde »"
+          ],
+          "bonne": 2,
+          "explication": "Après la mort de Saül et de Jonathan, David a composé un chant de deuil qu'il a appelé « l'Arc ». Ce nom rappelle peut-être l'arc que Jonathan lui avait donné. David aimait profondément son ami Jonathan.",
+          "reference": "2 Samuel 1:17, 18, 1 Samuel 18:4",
+          "verset": [
+            10,
+            1,
+            17,
+            18
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "cou-229",
+          "enonce": "À quel âge le grand prêtre Joad est-il mort ?",
+          "choix": [
+            "100 ans",
+            "150 ans",
+            "130 ans",
+            "120 ans"
+          ],
+          "bonne": 2,
+          "explication": "Le grand prêtre Joad est mort à 130 ans. On l'a enterré avec les rois dans la Cité de David, parce qu'il avait fait du bien en Israël pour Dieu et pour son temple. Il avait protégé le jeune roi Joas.",
+          "reference": "2 Chroniques 24:15, 16",
+          "verset": [
+            14,
+            24,
+            15,
+            16
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "cou-249",
+          "enonce": "Selon un opposant, quel animal aurait suffi à faire tomber la muraille de Néhémie ?",
+          "choix": [
+            "Une chèvre",
+            "Un renard",
+            "Un chacal",
+            "Un âne"
+          ],
+          "bonne": 1,
+          "explication": "Tobia se moquait des Juifs en disant que si un renard montait sur leur muraille, elle s'écroulerait. Néhémie n'a pas répondu aux moqueries. Il a prié Jéhovah et le peuple a continué à travailler de tout son cœur.",
+          "reference": "Néhémie 4:3",
+          "verset": [
+            16,
+            4,
+            3
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "cou-250",
+          "enonce": "Complète les paroles de Néhémie : « La joie qui vient de Jéhovah est votre... »",
+          "choix": [
+            "force",
+            "couronne",
+            "bouclier",
+            "forteresse"
+          ],
+          "bonne": 3,
+          "explication": "Néhémie a dit que la joie qui vient de Jéhovah est une forteresse. Le peuple pleurait en entendant la lecture de la Loi, mais Néhémie l'a encouragé à se réjouir, car c'était un jour saint. Cette joie protège et donne de la force.",
+          "reference": "Néhémie 8:9, 10",
+          "verset": [
+            16,
+            8,
+            9,
+            10
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "cou-315",
+          "enonce": "Combien de démons étaient sortis de Marie de Magdala ?",
+          "choix": [
+            "1",
+            "7",
+            "3",
+            "12"
+          ],
+          "bonne": 1,
+          "explication": "Luc précise que sept démons étaient sortis d'elle. Ensuite, elle a soutenu Jésus avec ses biens.",
+          "reference": "Luc 8:2, 3",
+          "verset": [
+            42,
+            8,
+            2,
+            3
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-059-1",
+          "enonce": "Jusqu'à quand Daniel est-il resté au service des rois de Babylone ?",
+          "choix": [
+            "Jusqu'à la première année du roi Cyrus",
+            "Pendant trois ans seulement",
+            "Jusqu'à son retour à Jérusalem",
+            "Jusqu'à la mort de Nabuchodonosor"
+          ],
+          "bonne": 0,
+          "explication": "Daniel est resté au service des rois de Babylone jusqu'à la première année du roi Cyrus. Il a servi fidèlement sous plusieurs rois pendant des dizaines d'années. Partout, il est resté fidèle à Jéhovah.",
+          "reference": "Daniel 1:21",
+          "verset": [
+            27,
+            1,
+            21
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-065-2",
+          "enonce": "Qu'a fait Esther quand le roi lui a tendu son sceptre la première fois ?",
+          "choix": [
+            "Elle est repartie sans rien dire",
+            "Elle l'a invité à un banquet avec Aman",
+            "Elle a demandé la mort d'Aman",
+            "Elle a tout de suite accusé Aman"
+          ],
+          "bonne": 1,
+          "explication": "Le roi était prêt à lui donner jusqu'à la moitié de son royaume, mais Esther l'a d'abord invité à un banquet avec Aman. Elle n'a dénoncé Aman qu'au deuxième banquet. Elle a agi avec sagesse et patience.",
+          "reference": "Esther 5:2-4",
+          "verset": [
+            17,
+            5,
+            2,
+            4
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-071-3",
+          "enonce": "Jusqu'à quel âge Hérode a-t-il fait tuer les garçons de Bethléem ?",
+          "choix": [
+            "Douze ans",
+            "Un an",
+            "Deux ans",
+            "Cinq ans"
+          ],
+          "bonne": 2,
+          "explication": "Hérode a fait tuer les garçons de Bethléem de deux ans et moins. Il voulait se débarrasser de celui qu'on appelait le « roi des Juifs ». Mais Jésus était déjà en sécurité en Égypte, car Jéhovah avait averti Joseph.",
+          "reference": "Matthieu 2:16",
+          "verset": [
+            40,
+            2,
+            16
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "per-120",
+          "enonce": "Qui suis-je ? Je suis un roi. / Les paroles que j'ai transmises m'ont été enseignées par ma mère.",
+          "choix": [
+            "Salomon",
+            "Lemouel",
+            "Agour",
+            "Ézéchias"
+          ],
+          "bonne": 1,
+          "explication": "C'est Lemouel. Le dernier chapitre des Proverbes contient les conseils que sa mère lui a enseignés quand il était roi. Elle l'a mis en garde contre l'abus de vin et lui a décrit ce qu'est une femme capable.",
+          "reference": "Proverbes 31:1",
+          "verset": [
+            20,
+            31,
+            1
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "per-213",
+          "enonce": "Qui était le père de Jean le Baptiseur ?",
+          "choix": [
+            "Zébédée",
+            "Siméon",
+            "Zacharie",
+            "Joseph"
+          ],
+          "bonne": 2,
+          "explication": "Zacharie était prêtre. Il est resté muet jusqu'à la naissance de son fils, parce qu'il n'avait pas cru l'ange.",
+          "reference": "Luc 1:13, 20, 63, 64",
+          "verset": [
+            42,
+            1,
+            13,
+            64
+          ],
+          "niveau": 3
+        }
+      ]
+    },
+    {
+      "id": "lieux",
+      "nom": "Lieux et pays",
+      "couleur": "vert",
+      "ordre": 1,
+      "questions": [
+        {
+          "id": "cof-402",
+          "enonce": "Quel fleuve les Israélites ont-ils traversé à pied sec pour entrer en Canaan ?",
+          "choix": [
+            "Le Jourdain",
+            "Le Nil",
+            "L'Euphrate",
+            "Le Tigre"
+          ],
+          "bonne": 0,
+          "explication": "Les Israélites ont traversé le Jourdain, alors en crue. Quand les prêtres qui portaient l'arche ont mis les pieds dans l'eau, le fleuve s'est arrêté de couler. Les prêtres sont restés au milieu jusqu'à ce que tout le peuple soit passé.",
+          "reference": "Josué 3:14-17",
+          "verset": [
+            6,
+            3,
+            14,
+            17
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-405",
+          "enonce": "Quelle ville l'armée assyrienne n'a-t-elle jamais pu prendre à l'époque d'Ézéchias ?",
+          "choix": [
+            "Babylone",
+            "Samarie",
+            "Lakish",
+            "Jérusalem"
+          ],
+          "bonne": 3,
+          "explication": "Jéhovah avait promis que Sennachérib n'entrerait pas dans Jérusalem. Un ange a frappé l'armée assyrienne.",
+          "reference": "2 Rois 19:32-35",
+          "verset": [
+            12,
+            19,
+            32,
+            35
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "cof-407",
+          "enonce": "Dans quelle région Jean le Baptiseur prêchait-il ?",
+          "choix": [
+            "La Galilée",
+            "La Samarie",
+            "Le désert de Judée",
+            "Le désert du Sinaï"
+          ],
+          "bonne": 2,
+          "explication": "Jean prêchait dans le désert de Judée en disant : « Repentez-vous, car le royaume des cieux s'est approché. »",
+          "reference": "Matthieu 3:1, 2",
+          "verset": [
+            40,
+            3,
+            1,
+            2
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-007-1",
+          "enonce": "Comment s'appelait la ville où les hommes ont voulu bâtir une tour très haute ?",
+          "choix": [
+            "Babel",
+            "Our",
+            "Sodome",
+            "Ninive"
+          ],
+          "bonne": 0,
+          "explication": "La ville s'appelait Babel. Les hommes voulaient s'y faire un nom au lieu d'obéir à Dieu, alors Jéhovah a mélangé leur langue et ils se sont dispersés. Le nom Babel signifie « confusion ».",
+          "reference": "Genèse 11:9",
+          "verset": [
+            1,
+            11,
+            9
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-030-1",
+          "enonce": "Sur quelle partie de sa maison Rahab a-t-elle caché les espions ?",
+          "choix": [
+            "Dans l'écurie",
+            "Sur le toit",
+            "Dans un coffre",
+            "À la cave"
+          ],
+          "bonne": 1,
+          "explication": "Rahab a caché les deux espions sur le toit, sous des tiges de lin qu'elle y avait étalées. Quand les hommes du roi de Jéricho sont venus, elle les a envoyés ailleurs. Elle croyait que Jéhovah donnerait le pays à Israël.",
+          "reference": "Josué 2:6",
+          "verset": [
+            6,
+            2,
+            6
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-047-4",
+          "enonce": "Où Élie s'est-il abrité au mont Horeb ?",
+          "choix": [
+            "Sous une tente",
+            "Sous un rocher au bord de l'eau",
+            "Dans une grotte",
+            "Dans une maison"
+          ],
+          "bonne": 2,
+          "explication": "Élie a marché jusqu'au mont Horeb et s'est abrité dans une grotte. C'est là que Jéhovah lui a parlé, non pas dans le vent ni dans le feu, mais par une voix calme. Jéhovah l'a encouragé et lui a confié une nouvelle mission.",
+          "reference": "1 Rois 19:8, 9",
+          "verset": [
+            11,
+            19,
+            8,
+            9
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lfb-054-1",
+          "enonce": "Dans quelle ville Jéhovah a-t-il envoyé Jonas ?",
+          "choix": [
+            "Babylone",
+            "Tarsis",
+            "Ninive",
+            "Damas"
+          ],
+          "bonne": 2,
+          "explication": "Jéhovah a envoyé Jonas à Ninive, une grande ville d'Assyrie dont les habitants étaient très méchants. Au lieu d'obéir, Jonas a d'abord fui dans la direction opposée. Plus tard, il y est allé et les habitants se sont repentis.",
+          "reference": "Jonas 1:1, 2",
+          "verset": [
+            32,
+            1,
+            1,
+            2
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lie-103",
+          "enonce": "Dans quelle ville Jésus a-t-il changé l'eau en vin lors d'un mariage ?",
+          "choix": [
+            "Cana",
+            "Naïn",
+            "Capharnaüm",
+            "Bethléem"
+          ],
+          "bonne": 0,
+          "explication": "C'est à un mariage à Cana, en Galilée, que Jésus a accompli son premier miracle. Le vin manquait, et Jésus a changé de l'eau en un vin excellent. Ses disciples ont alors cru en lui.",
+          "reference": "Jean 2:1-11",
+          "verset": [
+            43,
+            2,
+            1,
+            11
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "lie-104",
+          "enonce": "Dans quel village vivaient Lazare et ses sœurs Marthe et Marie ?",
+          "choix": [
+            "Béthanie",
+            "Emmaüs",
+            "Bethphagé",
+            "Sychar"
+          ],
+          "bonne": 0,
+          "explication": "Lazare vivait à Béthanie, un village près de Jérusalem, avec ses sœurs Marthe et Marie. Jésus aimait beaucoup cette famille. C'est là qu'il a ressuscité Lazare, mort depuis quatre jours.",
+          "reference": "Jean 11:1, 43, 44",
+          "verset": [
+            43,
+            11,
+            1,
+            44
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "com-115",
+          "enonce": "Dans quel pays Moïse s'est-il enfui après avoir tué un Égyptien ?",
+          "choix": [
+            "Édom",
+            "Madian",
+            "Canaan",
+            "Moab"
+          ],
+          "bonne": 1,
+          "explication": "Moïse s'est enfui à Madian pour échapper à Pharaon. Il s'y est marié et a vécu comme berger pendant 40 ans. C'est là, près d'un buisson en feu, que Jéhovah l'a appelé pour libérer son peuple.",
+          "reference": "Exode 2:15, Actes 7:29, 30",
+          "verset": [
+            2,
+            2,
+            15
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-118",
+          "enonce": "Quelle mer Jéhovah a-t-il ouverte pour faire passer les Israélites ?",
+          "choix": [
+            "La mer Méditerranée",
+            "La mer Rouge",
+            "La mer de Galilée",
+            "La mer Morte"
+          ],
+          "bonne": 1,
+          "explication": "Jéhovah a ouvert la mer Rouge avec un vent fort qui a soufflé toute la nuit. Les Israélites ont traversé à pied sec, puis l'eau s'est refermée sur l'armée de Pharaon. Jéhovah a sauvé son peuple.",
+          "reference": "Exode 14:21-28",
+          "verset": [
+            2,
+            14,
+            21,
+            28
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-125",
+          "enonce": "Dans quel pays Noémi et sa famille sont-elles parties à cause d'une famine ?",
+          "choix": [
+            "L'Égypte",
+            "Canaan",
+            "Édom",
+            "Moab"
+          ],
+          "bonne": 3,
+          "explication": "La famille a quitté Bethléem pour Moab. C'est là que les fils de Noémi ont épousé Ruth et Orpa.",
+          "reference": "Ruth 1:1-4",
+          "verset": [
+            8,
+            1,
+            1,
+            4
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-225",
+          "enonce": "Dans quel pays Daniel a-t-il été emmené en exil ?",
+          "choix": [
+            "Babylone",
+            "L'Assyrie",
+            "La Perse",
+            "L'Égypte"
+          ],
+          "bonne": 0,
+          "explication": "Daniel et ses amis ont été emmenés à Babylone par le roi Nabuchodonosor. On a voulu leur faire adopter la langue et la culture babyloniennes. Mais Daniel était décidé à rester fidèle à Jéhovah.",
+          "reference": "Daniel 1:1-4",
+          "verset": [
+            27,
+            1,
+            1,
+            4
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-306",
+          "enonce": "Dans quel pays Joseph s'est-il enfui avec Marie et Jésus ?",
+          "choix": [
+            "L'Égypte",
+            "Moab",
+            "La Syrie",
+            "Babylone"
+          ],
+          "bonne": 0,
+          "explication": "Joseph s'est enfui en Égypte avec Marie et Jésus. Un ange l'avait averti en rêve que le roi Hérode voulait tuer l'enfant. Joseph a obéi tout de suite et la famille est restée en Égypte jusqu'à la mort d'Hérode.",
+          "reference": "Matthieu 2:13, 14",
+          "verset": [
+            40,
+            2,
+            13,
+            14
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-034-2",
+          "enonce": "Où les Israélites se cachaient-ils pour échapper aux Madianites ?",
+          "choix": [
+            "Dans des tours",
+            "Dans le tabernacle",
+            "En Égypte",
+            "Dans des grottes et des montagnes"
+          ],
+          "bonne": 3,
+          "explication": "Les Israélites se cachaient dans des grottes et des montagnes, car les Madianites venaient détruire leurs récoltes. Ils avaient abandonné Jéhovah pour de faux dieux. Quand ils ont appelé Jéhovah à l'aide, il leur a envoyé Gédéon.",
+          "reference": "Juges 6:2",
+          "verset": [
+            7,
+            6,
+            2
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lie-106",
+          "enonce": "De quelle ville l'apôtre Paul était-il originaire ?",
+          "choix": [
+            "Tarse",
+            "Antioche",
+            "Éphèse",
+            "Corinthe"
+          ],
+          "bonne": 0,
+          "explication": "Paul était né à Tarse, en Cilicie, une ville importante. Il avait grandi à Jérusalem, où il avait étudié auprès de Gamaliel. Il était aussi citoyen romain de naissance.",
+          "reference": "Actes 21:39, 22:3",
+          "verset": [
+            44,
+            21,
+            39
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "ass-703",
+          "type": "association",
+          "enonce": "Relie chaque personnage au lieu où il a montré son courage.",
+          "paires": [
+            [
+              "Élie",
+              "le mont Carmel"
+            ],
+            [
+              "Barak",
+              "le mont Thabor"
+            ],
+            [
+              "David",
+              "la vallée d'Ela"
+            ],
+            [
+              "Élisée",
+              "Dotân"
+            ]
+          ],
+          "explication": "Élie a affronté les prophètes de Baal au mont Carmel, et Barak est descendu du mont Thabor pour combattre Sissera. David a battu Goliath dans la vallée d'Ela, et Élisée est resté calme quand l'armée syrienne a encerclé Dotân.",
+          "reference": "1 Rois 18:19, Juges 4:14, 1 Samuel 17:2, 2 Rois 6:13",
+          "verset": [
+            11,
+            18,
+            19
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "ass-711",
+          "type": "association",
+          "enonce": "Relie chaque lieu à ce qui s'y est passé.",
+          "paires": [
+            [
+              "Moria",
+              "Abraham est prêt à offrir Isaac"
+            ],
+            [
+              "Jéricho",
+              "les murailles s'effondrent"
+            ],
+            [
+              "Sarepta",
+              "la farine et l'huile ne s'épuisent pas"
+            ],
+            [
+              "Patmos",
+              "Jean reçoit la Révélation"
+            ]
+          ],
+          "explication": "À Moria, Abraham a été prêt à offrir Isaac, et à Jéricho, les murailles se sont effondrées. À Sarepta, la farine et l'huile d'une veuve ne se sont pas épuisées, et à Patmos, Jean a reçu la Révélation. Chacun de ces lieux rappelle un acte de foi.",
+          "reference": "Genèse 22:2, Josué 6:20, 1 Rois 17:9, 16, Révélation 1:9",
+          "verset": [
+            1,
+            22,
+            2
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "cou-236",
+          "enonce": "Où l'armée assyrienne a-t-elle emmené le roi Manassé prisonnier ?",
+          "choix": [
+            "À Babylone",
+            "À Ninive",
+            "En Égypte",
+            "À Damas"
+          ],
+          "bonne": 0,
+          "explication": "Piège : ce sont les Assyriens qui l'ont capturé, mais ils l'ont emmené à Babylone. Là, il s'est humilié devant Jéhovah.",
+          "reference": "2 Chroniques 33:11-13",
+          "verset": [
+            14,
+            33,
+            11,
+            13
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-016-1",
+          "enonce": "Dans quel pays vivait Job ?",
+          "choix": [
+            "Édom",
+            "Canaan",
+            "Ouz",
+            "Moab"
+          ],
+          "bonne": 2,
+          "explication": "Job vivait au pays d'Ouz. C'était un homme riche, droit et fidèle à Jéhovah. Même quand Satan lui a tout enlevé, Job est resté fidèle, et Jéhovah l'a béni.",
+          "reference": "Job 1:1",
+          "verset": [
+            18,
+            1,
+            1
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-043-1",
+          "enonce": "D'où venaient les cèdres que David a rassemblés pour le futur temple ?",
+          "choix": [
+            "De Tyr et de Sidon",
+            "D'Égypte",
+            "Du désert de Juda",
+            "De Babylone"
+          ],
+          "bonne": 0,
+          "explication": "Les cèdres venaient de Tyr et de Sidon, dont les habitants en ont apporté beaucoup à David. Comme Salomon était encore jeune, David a préparé une grande quantité de matériaux avant sa mort. Salomon a ensuite construit le temple.",
+          "reference": "1 Chroniques 22:4",
+          "verset": [
+            13,
+            22,
+            4
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-052-2",
+          "enonce": "Dans quelle ville Élisée a-t-il conduit les soldats syriens aveuglés ?",
+          "choix": [
+            "Damas",
+            "Jérusalem",
+            "Samarie",
+            "Dotân"
+          ],
+          "bonne": 2,
+          "explication": "Élisée a conduit les soldats syriens aveuglés jusqu'à Samarie, la ville où vivait le roi d'Israël. Là, leurs yeux se sont ouverts. Élisée a demandé au roi de leur donner à manger et de les renvoyer chez eux.",
+          "reference": "2 Rois 6:19, 20",
+          "verset": [
+            12,
+            6,
+            19,
+            20
+          ],
+          "niveau": 3
+        }
+      ]
+    },
+    {
+      "id": "livres",
+      "nom": "Livres de la Bible",
+      "couleur": "bleu-clair",
+      "ordre": 2,
+      "questions": [
+        {
+          "id": "cof-506",
+          "enonce": "Quel chapitre de la lettre aux Hébreux cite de nombreux hommes et femmes de foi comme Hénoch, Noé, Abraham et Rahab ?",
+          "choix": [
+            "Hébreux 13",
+            "Hébreux 1",
+            "Hébreux 6",
+            "Hébreux 11"
+          ],
+          "bonne": 3,
+          "explication": "C'est Hébreux 11. Ce chapitre présente une longue liste de serviteurs de Dieu qui ont montré une foi remarquable, comme Hénoch, Noé, Abraham et Rahab. Il explique que sans la foi, il est impossible de plaire à Dieu.",
+          "reference": "Hébreux 11:5, 7, 8, 31",
+          "verset": [
+            58,
+            11,
+            5,
+            31
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "liv-104",
+          "enonce": "Quel livre vient juste après les quatre Évangiles ?",
+          "choix": [
+            "Romains",
+            "Actes",
+            "Hébreux",
+            "Révélation"
+          ],
+          "bonne": 1,
+          "explication": "Juste après les quatre Évangiles vient le livre des Actes, écrit par Luc. Il raconte la naissance et le développement de l'assemblée chrétienne après la mort de Jésus. On y lit le don de l'esprit saint à la Pentecôte et les voyages de Paul.",
+          "reference": "Actes 1:1-3",
+          "verset": [
+            44,
+            1,
+            1,
+            3
+          ],
+          "niveau": 1
+        },
+        {
+          "id": "com-324",
+          "enonce": "Quel livre de la Bible l'apôtre Jean a-t-il reçu en vision sur l'île de Patmos ?",
+          "choix": [
+            "L'Évangile de Jean",
+            "Les Actes",
+            "La première lettre de Jean",
+            "La Révélation"
+          ],
+          "bonne": 3,
+          "explication": "Jean a reçu la Révélation en vision sur l'île de Patmos. Il y avait été exilé à cause de son témoignage au sujet de Jésus. C'est plus tard qu'il a écrit son Évangile.",
+          "reference": "Révélation 1:1, 9-11",
+          "verset": [
+            66,
+            1,
+            1,
+            9
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-325",
+          "enonce": "Combien de livres de la Bible l'apôtre Jean a-t-il écrits ?",
+          "choix": [
+            "3",
+            "5",
+            "1",
+            "4"
+          ],
+          "bonne": 1,
+          "explication": "L'apôtre Jean a écrit 5 livres de la Bible. Il s'agit d'un Évangile, de trois lettres et de la Révélation. Il est l'un des derniers rédacteurs de la Bible.",
+          "reference": "Jean 21:24, 1 Jean, 2 Jean, 3 Jean, Révélation 1:1",
+          "verset": [
+            43,
+            21,
+            24
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-326",
+          "enonce": "Dans quel livre de la Bible se trouvent les récits de Déborah, de Gédéon et de Samson ?",
+          "choix": [
+            "1 Samuel",
+            "Josué",
+            "Juges",
+            "Ruth"
+          ],
+          "bonne": 2,
+          "explication": "Les récits de Déborah, de Gédéon et de Samson se trouvent dans le livre des Juges. Il raconte l'époque où Israël abandonnait souvent Jéhovah. Chaque fois que le peuple l'appelait à l'aide, Jéhovah suscitait des juges pour le délivrer.",
+          "reference": "Juges 2:16, 4:4, 6:11, 13:24",
+          "verset": [
+            7,
+            2,
+            16
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-328",
+          "enonce": "Quel livre de la Bible raconte la reconstruction des murailles de Jérusalem ?",
+          "choix": [
+            "Néhémie",
+            "Esther",
+            "Esdras",
+            "Aggée"
+          ],
+          "bonne": 0,
+          "explication": "Piège : Esdras raconte surtout la reconstruction du temple. Néhémie raconte celle des murailles.",
+          "reference": "Néhémie 2:17, 6:15",
+          "verset": [
+            16,
+            2,
+            17
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "com-329",
+          "enonce": "Dans quel livre de la Bible se trouve l'amitié entre Jonathan et David ?",
+          "choix": [
+            "1 Samuel",
+            "1 Rois",
+            "2 Samuel",
+            "1 Chroniques"
+          ],
+          "bonne": 0,
+          "explication": "Leur amitié est racontée dans 1 Samuel. Le chant de deuil de David pour Jonathan, lui, se trouve au début de 2 Samuel.",
+          "reference": "1 Samuel 18:1-4, 20:42, 2 Samuel 1:17-27",
+          "verset": [
+            9,
+            18,
+            1,
+            4
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-001-3",
+          "enonce": "Quel livre de la Bible commence par « Au commencement, Dieu créa les cieux et la terre » ?",
+          "choix": [
+            "Exode",
+            "Jean",
+            "Psaumes",
+            "Genèse"
+          ],
+          "bonne": 3,
+          "explication": "C'est la Genèse. « Au commencement, Dieu créa les cieux et la terre » est le tout premier verset de la Bible. Le livre de la Genèse raconte la création, puis les débuts de l'histoire humaine.",
+          "reference": "Genèse 1:1",
+          "verset": [
+            1,
+            1,
+            1
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-035-4",
+          "enonce": "Quel conseil de Jésus rappelle la persévérance d'Anne dans la prière ?",
+          "choix": [
+            "Ne vous inquiétez pas du lendemain",
+            "Continuez à demander, et on vous donnera",
+            "Ne jugez pas",
+            "Soyez le sel de la terre"
+          ],
+          "bonne": 1,
+          "explication": "Jésus a dit : « Continuez à demander, et on vous donnera. » Cela rappelle Anne, qui a prié Jéhovah de tout son cœur pour avoir un fils. Jéhovah l'a écoutée, et elle a eu Samuel.",
+          "reference": "Matthieu 7:7",
+          "verset": [
+            40,
+            7,
+            7
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-039-6",
+          "enonce": "Selon 1 Samuel 15:22, qu'est-ce qui vaut mieux qu'un sacrifice ?",
+          "choix": [
+            "Chanter",
+            "Donner de l'or",
+            "Obéir",
+            "Jeûner"
+          ],
+          "bonne": 2,
+          "explication": "Selon 1 Samuel 15:22, obéir vaut mieux qu'un sacrifice. Saül avait désobéi en gardant le meilleur du bétail des Amalécites, en disant que c'était pour le sacrifier. Jéhovah veut avant tout qu'on lui obéisse.",
+          "reference": "1 Samuel 15:22",
+          "verset": [
+            9,
+            15,
+            22
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-091-5",
+          "enonce": "Dans quel verset Jésus dit-il : « Je suis le chemin, la vérité et la vie » ?",
+          "choix": [
+            "Jean 14:6",
+            "Jean 10:11",
+            "Jean 11:25",
+            "Jean 8:12"
+          ],
+          "bonne": 0,
+          "explication": "C'est en Jean 14:6, le dernier soir avant sa mort, que Jésus a dit être le chemin, la vérité et la vie. Il a ajouté que personne ne vient au Père sans passer par lui.",
+          "reference": "Jean 14:6",
+          "verset": [
+            43,
+            14,
+            6
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "liv-106",
+          "enonce": "Quel livre raconte le retour des Juifs de Babylone et la reconstruction du temple ?",
+          "choix": [
+            "Esdras",
+            "Esther",
+            "Daniel",
+            "Lamentations"
+          ],
+          "bonne": 0,
+          "explication": "C'est le livre d'Esdras. Il commence avec le décret de Cyrus qui autorise les Juifs à rentrer de Babylone et à rebâtir le temple. Il raconte aussi comment Esdras a enseigné la Loi au peuple.",
+          "reference": "Esdras 1:1-3",
+          "verset": [
+            15,
+            1,
+            1,
+            3
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "liv-107",
+          "enonce": "Dans quel Évangile trouve-t-on l'exemple du bon Samaritain ?",
+          "choix": [
+            "Matthieu",
+            "Marc",
+            "Luc",
+            "Jean"
+          ],
+          "bonne": 2,
+          "explication": "Jésus a raconté l'exemple du bon Samaritain pour répondre à la question : « Qui est mon prochain ? »",
+          "reference": "Luc 10:29-37",
+          "verset": [
+            42,
+            10,
+            29,
+            37
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "liv-109",
+          "enonce": "Quel livre termine les Écritures hébraïques et araméennes ?",
+          "choix": [
+            "Malachie",
+            "Zacharie",
+            "Aggée",
+            "Daniel"
+          ],
+          "bonne": 0,
+          "explication": "Malachie est le dernier livre des Écritures hébraïques et araméennes dans l'ordre de nos Bibles. Ce prophète a appelé le peuple à revenir vers Jéhovah. Il a aussi annoncé un messager qui préparerait le chemin.",
+          "reference": "Malachie 1:1",
+          "verset": [
+            39,
+            1,
+            1
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "liv-110",
+          "enonce": "Dans quel Évangile Jésus est-il appelé « la Parole » dès le premier verset ?",
+          "choix": [
+            "Matthieu",
+            "Luc",
+            "Marc",
+            "Jean"
+          ],
+          "bonne": 3,
+          "explication": "C'est l'Évangile de Jean. Il commence en présentant Jésus comme « la Parole », celui par qui Dieu communiquait. Plus loin, Jean explique que la Parole est devenue chair et a vécu parmi les hommes.",
+          "reference": "Jean 1:1, 14",
+          "verset": [
+            43,
+            1,
+            1,
+            14
+          ],
+          "niveau": 2
+        },
+        {
+          "id": "lfb-026-5",
+          "enonce": "Quel livre dit que les Israélites n'ont pas pu entrer dans le pays à cause de leur manque de foi ?",
+          "choix": [
+            "Josué",
+            "Romains",
+            "Hébreux",
+            "Jacques"
+          ],
+          "bonne": 2,
+          "explication": "C'est la lettre aux Hébreux. Elle explique que les Israélites qui avaient manqué de foi n'ont pas pu entrer dans le pays promis. Ils sont morts dans le désert pendant 40 ans, sauf Josué et Caleb.",
+          "reference": "Hébreux 3:17-19",
+          "verset": [
+            58,
+            3,
+            17,
+            19
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-032-5",
+          "enonce": "Quel psaume dit que les femmes qui annoncent la bonne nouvelle forment une grande armée ?",
+          "choix": [
+            "Psaume 83",
+            "Psaume 119",
+            "Psaume 23",
+            "Psaume 68"
+          ],
+          "bonne": 3,
+          "explication": "C'est le Psaume 68, qui dit que les femmes qui annoncent la bonne nouvelle forment une grande armée. Déborah et Jael sont des exemples de femmes courageuses. Aujourd'hui encore, beaucoup de sœurs annoncent la bonne nouvelle.",
+          "reference": "Psaume 68:11",
+          "verset": [
+            19,
+            68,
+            11
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-066-5",
+          "enonce": "Quel verset dit : « Heureux ceux qui entendent la parole de Dieu et y obéissent » ?",
+          "choix": [
+            "Matthieu 7:24",
+            "Luc 11:28",
+            "Jean 13:17",
+            "Jacques 1:22"
+          ],
+          "bonne": 1,
+          "explication": "C'est Luc 11:28. Ce verset rappelle le peuple au temps de Néhémie, qui a écouté la lecture de la Loi pendant des heures et s'est engagé à obéir. Écouter la parole de Dieu ne suffit pas, il faut aussi la mettre en pratique.",
+          "reference": "Luc 11:28",
+          "verset": [
+            42,
+            11,
+            28
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-078-5",
+          "enonce": "Dans quels versets Jésus ordonne-t-il de faire des disciples de toutes les nations ?",
+          "choix": [
+            "Matthieu 28:19, 20",
+            "Jean 17:3",
+            "Marc 16:15",
+            "Actes 1:8"
+          ],
+          "bonne": 0,
+          "explication": "C'est Matthieu 28:19, 20. Après sa résurrection, Jésus a demandé à ses disciples de faire des disciples de toutes les nations, de les enseigner et de les baptiser. Il a promis d'être avec eux tous les jours.",
+          "reference": "Matthieu 28:19, 20",
+          "verset": [
+            40,
+            28,
+            19,
+            20
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "lfb-103-2",
+          "enonce": "Quel prophète a annoncé que le loup habitera avec l'agneau ?",
+          "choix": [
+            "Ézéchiel",
+            "Isaïe",
+            "Michée",
+            "Jérémie"
+          ],
+          "bonne": 1,
+          "explication": "C'est Isaïe qui a annoncé que le loup habitera avec l'agneau. Dans le Paradis, les animaux ne seront plus dangereux, et un petit garçon pourra les conduire. La terre sera remplie de la connaissance de Jéhovah.",
+          "reference": "Isaïe 11:6-9",
+          "verset": [
+            23,
+            11,
+            6,
+            9
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "liv-203",
+          "enonce": "Combien d'années Salomon a-t-il mis à construire le temple ?",
+          "choix": [
+            "3 ans",
+            "7 ans",
+            "13 ans",
+            "40 ans"
+          ],
+          "bonne": 1,
+          "explication": "Le temple a été terminé en 7 ans. Piège : Salomon a mis 13 ans à construire son propre palais.",
+          "reference": "1 Rois 6:38, 7:1",
+          "verset": [
+            11,
+            6,
+            38
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "liv-205",
+          "enonce": "Avec quoi Jésus a-t-il nourri environ 5 000 hommes ?",
+          "choix": [
+            "7 pains et quelques petits poissons",
+            "5 pains et 2 poissons",
+            "2 pains et 5 poissons",
+            "12 pains et 2 poissons"
+          ],
+          "bonne": 1,
+          "explication": "Jésus a nourri environ 5 000 hommes avec 5 pains et 2 poissons, et il est resté 12 paniers pleins. Piège : les 7 pains et quelques petits poissons, c'est l'autre miracle, pour environ 4 000 hommes.",
+          "reference": "Matthieu 14:17-21, 15:34-38",
+          "verset": [
+            40,
+            14,
+            17,
+            21
+          ],
+          "niveau": 3
+        },
+        {
+          "id": "liv-207",
+          "enonce": "Dans quel livre se trouve la vision de la statue faite de quatre métaux ?",
+          "choix": [
+            "Ézéchiel",
+            "Daniel",
+            "Zacharie",
+            "Révélation"
+          ],
+          "bonne": 1,
+          "explication": "Cette vision se trouve dans le livre de Daniel. Nabuchodonosor a rêvé d'une statue d'or, d'argent, de cuivre et de fer, et Jéhovah a révélé à Daniel ce qu'elle signifiait. Une pierre détruisait la statue, image du Royaume de Dieu.",
+          "reference": "Daniel 2:31-33",
+          "verset": [
+            27,
+            2,
+            31,
+            33
+          ],
+          "niveau": 3
+        }
+      ]
+    }
+  ]
+}
