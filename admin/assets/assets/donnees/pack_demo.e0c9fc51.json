@@ -1534,7 +1534,7 @@
       "questions": [
         {
           "id": "cof-506",
-          "enonce": "Quel chapitre de la lettre aux Hébreux cite de nombreux hommes et femmes de foi comme Hénoch, Noé, Abraham et Rahab ?",
+          "enonce": "Quel chapitre de la lettre aux Hébreux cite de nombreux hommes et femmes de foi comme Hénok, Noé, Abraham et Rahab ?",
           "choix": [
             "Hébreux 13",
             "Hébreux 1",
@@ -1542,7 +1542,7 @@
             "Hébreux 11"
           ],
           "bonne": 3,
-          "explication": "C'est Hébreux 11. Ce chapitre présente une longue liste de serviteurs de Dieu qui ont montré une foi remarquable, comme Hénoch, Noé, Abraham et Rahab. Il explique que sans la foi, il est impossible de plaire à Dieu.",
+          "explication": "C'est Hébreux 11. Ce chapitre présente une longue liste de serviteurs de Dieu qui ont montré une foi remarquable, comme Hénok, Noé, Abraham et Rahab. Il explique que sans la foi, il est impossible de plaire à Dieu.",
           "reference": "Hébreux 11:5, 7, 8, 31",
           "verset": [
             58,
