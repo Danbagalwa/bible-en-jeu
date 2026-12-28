@@ -32,7 +32,7 @@
             1,
             9
           ],
-          "recit": "Des siècles après Adam, la terre est remplie de violence. Des anges ont quitté le ciel, pris un corps humain et épousé des femmes. Leurs fils, les Nephilim, sont des géants brutaux qui terrorisent les gens. Presque tout le monde a oublié Jéhovah. Pourtant, un homme est différent : Noé. Comme son arrière-grand-père Hénoch, il « marche avec le vrai Dieu ». Noé est marié et a trois fils : Sem, Cham et Japhet. Il leur apprend à aimer Jéhovah et à rester honnêtes, même quand tout le monde autour d'eux fait le mal. Jéhovah voit que la méchanceté des humains est immense. Il décide de mettre fin à ce monde corrompu. Mais il ne veut pas détruire ceux qui le servent fidèlement. Noé a trouvé la faveur de Jéhovah. Ce que Dieu va lui demander va changer sa vie et celle de toute sa famille. Et Noé, lui, est prêt à écouter. Il va bientôt recevoir une mission unique.",
+          "recit": "Des siècles après Adam, la terre est remplie de violence. Des anges ont quitté le ciel, pris un corps humain et épousé des femmes. Leurs fils, les Nephilim, sont des géants brutaux qui terrorisent les gens. Presque tout le monde a oublié Jéhovah. Pourtant, un homme est différent : Noé. Comme son arrière-grand-père Hénok, il « marche avec le vrai Dieu ». Noé est marié et a trois fils : Sem, Cham et Japhet. Il leur apprend à aimer Jéhovah et à rester honnêtes, même quand tout le monde autour d'eux fait le mal. Jéhovah voit que la méchanceté des humains est immense. Il décide de mettre fin à ce monde corrompu. Mais il ne veut pas détruire ceux qui le servent fidèlement. Noé a trouvé la faveur de Jéhovah. Ce que Dieu va lui demander va changer sa vie et celle de toute sa famille. Et Noé, lui, est prêt à écouter. Il va bientôt recevoir une mission unique.",
           "questions": [
             {
               "id": "pc-noe-1-1",
@@ -79,7 +79,7 @@
               "type": "vrai_faux",
               "enonce": "La Bible dit que Noé « marchait avec le vrai Dieu ».",
               "bonne": true,
-              "explication": "C'est vrai. Noé était un homme juste et intègre, qui marchait avec le vrai Dieu. Comme Hénoch avant lui, il vivait d'une façon qui plaisait à Jéhovah, même au milieu d'un monde violent.",
+              "explication": "C'est vrai. Noé était un homme juste et intègre, qui marchait avec le vrai Dieu. Comme Hénok avant lui, il vivait d'une façon qui plaisait à Jéhovah, même au milieu d'un monde violent.",
               "reference": "Genèse 6:1-9",
               "verset": [
                 1,

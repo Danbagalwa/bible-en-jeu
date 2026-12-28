@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Invitation — Bible en Jeu</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2A84F5">
+  <link rel="icon" href="images/icone.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .code { font-family: inherit; font-size: 44px; font-weight: 700; letter-spacing: 4px; margin: 4px 0 12px; }
+  </style>
+</head>
+<body>
+  <!-- Lien d'invitation partagé depuis l'application (texte ou QR code) :
+       rejoindre.html?groupe=123456 (groupe) ou rejoindre.html?duel=123456 (duel en ligne).
+       Ouvre l'application si elle est installée (bibleenjeu://groupe/123456), sinon propose la version en ligne
+       ou le téléchargement. Le code est vérifié (6 chiffres) et n'est jamais inséré tel quel dans la page. -->
+  <main class="page">
+    <header class="entete">
+      <img src="images/logo.png" alt="Bible en Jeu" width="200" height="200" style="width:min(200px,60%)">
+    </header>
+    <section class="carte" style="text-align:center">
+      <h2 id="titre">Invitation</h2>
+      <p id="texte">On vous invite à jouer à <strong>Bible en Jeu</strong>.</p>
+      <p class="code" id="code" hidden></p>
+      <div class="boutons" style="grid-template-columns:1fr">
+        <a class="bouton" id="ouvrir" href="./">Ouvrir dans l'application</a>
+        <a class="bouton secondaire" id="enligne" href="jouer/">Jouer en ligne</a>
+        <a class="bouton ordinateur" href="./">Télécharger l'application</a>
+      </div>
+      <p class="petit" id="aide">L'application n'est pas installée ? Téléchargez-la, puis touchez de nouveau le lien,
+        ou tapez le code dans l'application.</p>
+    </section>
+  </main>
+  <script>
+    var p = new URLSearchParams(location.search);
+    var type = p.get('groupe') !== null ? 'groupe' : (p.get('duel') !== null ? 'duel' : '');
+    var code = ((type && p.get(type)) || '').replace(/\D/g, '');
+    if (!type || !/^\d{6}$/.test(code)) {
+      document.getElementById('titre').textContent = 'Lien incomplet';
+      document.getElementById('texte').textContent =
+        "Ce lien d'invitation est incomplet. Demandez le code à 6 chiffres à la personne qui vous invite.";
+      document.getElementById('ouvrir').hidden = true;
+    } else {
+      var groupe = type === 'groupe';
+      document.getElementById('titre').textContent = groupe ? 'Rejoindre un groupe' : 'Un duel vous attend !';
+      document.getElementById('texte').textContent = groupe
+        ? 'On vous invite dans un groupe de Bible en Jeu. Le code du groupe :'
+        : 'On vous défie en duel dans Bible en Jeu. Le code du duel :';
+      var affiche = document.getElementById('code');
+      affiche.textContent = code.slice(0, 3) + ' ' + code.slice(3);
+      affiche.hidden = false;
+      // Android : lien « intent » (repli sur cette page si l'app n'est pas installée) ; ailleurs : schéma de l'app.
+      var android = /Android/i.test(navigator.userAgent);
+      document.getElementById('ouvrir').href = android
+        ? 'intent://' + type + '/' + code + '#Intent;scheme=bibleenjeu;package=com.bibleenjeu.app;S.browser_fallback_url='
+          + encodeURIComponent(location.href.split('#')[0].replace(/&sansapp=1/, '') + '&sansapp=1') + ';end'
+        : 'bibleenjeu://' + type + '/' + code;
+      // Retour du lien « intent » : l'application n'est pas sur ce téléphone.
+      if (p.get('sansapp') === '1') {
+        document.getElementById('ouvrir').hidden = true;
+        document.getElementById('aide').innerHTML =
+          "<strong>L'application n'est pas encore sur ce téléphone.</strong> Téléchargez-la, ou jouez en ligne avec ce code.";
+      }
+      document.getElementById('enligne').href = groupe ? 'jouer/#/groupes?code=' + code : 'jouer/#/duel?code=' + code;
+    }
+  </script>
+</body>
+</html>

@@ -2,27 +2,27 @@
   "version": 1,
   "entries": [
     {
-      "url": "assets/AssetManifest.bin.3527a872.json",
-      "hash": "3527a872",
-      "size": 3338,
+      "url": "assets/AssetManifest.bin.4a1004a6.json",
+      "hash": "4a1004a6",
+      "size": 3834,
       "urlHashed": true
     },
     {
-      "url": "assets/AssetManifest.e4910016.bin",
-      "hash": "e4910016",
-      "size": 2500,
+      "url": "assets/AssetManifest.fc6e92f0.bin",
+      "hash": "fc6e92f0",
+      "size": 2874,
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.bb7fc87f.json",
-      "hash": "bb7fc87f",
+      "url": "assets/FontManifest.07f50f1d.json",
+      "hash": "07f50f1d",
       "size": 472,
       "urlHashed": true
     },
     {
-      "url": "assets/NOTICES.e59f59fa",
-      "hash": "e59f59fa",
-      "size": 1479077,
+      "url": "assets/NOTICES.1c6aa4d6",
+      "hash": "1c6aa4d6",
+      "size": 1501746,
       "urlHashed": true
     },
     {
@@ -74,15 +74,45 @@
       "urlHashed": true
     },
     {
-      "url": "assets/assets/donnees/pack_demo.354789e8.json",
-      "hash": "354789e8",
-      "size": 71497,
+      "url": "assets/assets/donnees/pack_demo.e0c9fc51.json",
+      "hash": "e0c9fc51",
+      "size": 71495,
       "urlHashed": true
     },
     {
-      "url": "assets/assets/donnees/parcours.efac73c5.json",
-      "hash": "efac73c5",
-      "size": 113654,
+      "url": "assets/assets/donnees/parcours.a12ce9bc.json",
+      "hash": "a12ce9bc",
+      "size": 113652,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/emojis/bien.1e4231ba.json",
+      "hash": "1e4231ba",
+      "size": 48154,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/emojis/courage.92a40376.json",
+      "hash": "92a40376",
+      "size": 69765,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/emojis/excellent.6cc02b10.json",
+      "hash": "6cc02b10",
+      "size": 67877,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/emojis/moyen.81b63e6a.json",
+      "hash": "81b63e6a",
+      "size": 30013,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/emojis/parfait.11faaec0.json",
+      "hash": "11faaec0",
+      "size": 46757,
       "urlHashed": true
     },
     {
@@ -188,9 +218,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.eb70c9cd.otf",
-      "hash": "eb70c9cd",
-      "size": 20936,
+      "url": "assets/fonts/MaterialIcons-Regular.2032ffa5.otf",
+      "hash": "2032ffa5",
+      "size": 23532,
       "urlHashed": true
     },
     {
@@ -237,7 +267,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "c9ea8826",
+      "hash": "e0216d9f",
       "size": 14579,
       "urlHashed": false
     },
@@ -272,9 +302,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.c588a731.js",
-      "hash": "c588a731",
-      "size": 4903800,
+      "url": "main.dart.c05042a7.js",
+      "hash": "c05042a7",
+      "size": 5240586,
       "urlHashed": true
     },
     {
@@ -339,7 +369,7 @@
     },
     {
       "url": "version.json",
-      "hash": "152a10e9",
+      "hash": "925d3e67",
       "size": 94,
       "urlHashed": false
     }
